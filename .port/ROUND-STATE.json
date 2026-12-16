@@ -6110,15 +6110,27 @@
     "dirs": [
      "jivinstev/TheLastSword#1.21.10"
     ],
+    "dispatched": "2026-12-16T20:54:17Z",
     "extra": {},
+    "finished": "2026-12-16T20:56:58Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.10:review",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "review",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "blocking": [],
+     "commits": [
+      "84271227"
+     ],
+     "fixed": [],
+     "not_ok": 0,
+     "summary": "$ROUND_DIR/round/summaries/TheLastSword@1.21.10_review.md"
+    },
+    "started": "2026-12-16T20:54:17Z",
+    "status": "ok",
     "step": "review",
     "version": "1.21.10"
    },
@@ -6131,14 +6143,16 @@
      "jivinstev/TheLastSword#1.21.10"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:56:58Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.10:fix",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "fix",
     "version": "1.21.10"
    },
@@ -6151,14 +6165,16 @@
      "jivinstev/TheLastSword#1.21.10"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:56:58Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.10:recheck",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "recheck",
     "version": "1.21.10"
    },
@@ -6734,7 +6750,9 @@
     "phase": "upstream",
     "pid": 28866,
     "pstart": "1452465",
-    "result": {},
+    "result": {
+     "pre_merge": "fb02907d991b55803deb81230321dbeb21c3026d"
+    },
     "started": "2026-12-16T20:54:15Z",
     "status": "running",
     "step": "mergeup",
@@ -7777,5 +7795,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:54:15Z"
+ "updated_at": "2026-12-16T20:56:58Z"
 }
