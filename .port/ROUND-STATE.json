@@ -4602,13 +4602,20 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.3:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
     "note": "runs again: code committed after the gated commit dafe05d51420 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 17728,
+    "pstart": "2123041",
+    "result": {
+     "dispatched_at": "2026-12-16T22:25:20Z",
+     "dispatched_for": 49919452815
+    },
+    "started": "2026-12-16T22:25:18Z",
+    "status": "running",
     "step": "depgate",
     "version": "26.3"
    },
@@ -7729,18 +7736,23 @@
      "jivinstev/TheLastSword#26.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T22:28:29Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.2:gates",
     "kind": "tool",
     "lock": true,
+    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records fbaf980d02da",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "ci_record": true,
+     "gated_at": 1797459812.4526124,
+     "gated_head": "99385f497704a7eb14925aa3cca183c6577b1c95",
+     "head_after": "fbaf980d02da9f97c0974aedad81f56f0f6eda39",
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_gates.log"
+    },
     "started": "2026-12-16T22:23:32Z",
-    "status": "running",
+    "status": "ok",
     "step": "gates",
     "version": "26.2"
    },
@@ -8334,5 +8346,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:25:16Z"
+ "updated_at": "2026-12-16T22:28:29Z"
 }
