@@ -1291,18 +1291,23 @@
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:27:43Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.3:gates",
     "kind": "tool",
     "lock": true,
+    "note": "build and Gate A/B green (reused from 2c20bb20bc7a); Gate C is the PR's CI (the gate of record)",
     "phase": "overhead",
-    "pid": 2316,
-    "pstart": "32810",
-    "result": {},
+    "result": {
+     "ci_record": true,
+     "gated_at": 1797442063.4419494,
+     "gated_head": "adfa1a411a9220504e337791a46a9ba008322ff2",
+     "head_after": "adfa1a411a9220504e337791a46a9ba008322ff2",
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.3_gates.log"
+    },
     "started": "2026-12-16T17:27:43Z",
-    "status": "running",
+    "status": "ok",
     "step": "gates",
     "version": "1.21.3"
    },
