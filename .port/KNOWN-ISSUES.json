@@ -1300,18 +1300,60 @@
       "severity": "S2",
       "source": "review",
       "status": {
-        "1.21.1": "open",
-        "1.21.10": "fixed@c5e44c0",
-        "1.21.11": "fixed@c5e44c0",
-        "1.21.3": "open",
-        "1.21.4": "open",
-        "1.21.5": "fixed@c5e44c0",
-        "1.21.8": "fixed@c5e44c0",
-        "26.1.2": "fixed@c5e44c0",
-        "26.2": "fixed@c5e44c0",
-        "26.3": "fixed@c5e44c0"
+        "1.21.1": "fixed@3b9633d0",
+        "1.21.10": "fixed@3b9633d0",
+        "1.21.11": "fixed@3b9633d0",
+        "1.21.3": "fixed@3b9633d0",
+        "1.21.4": "fixed@3b9633d0",
+        "1.21.5": "fixed@3b9633d0",
+        "1.21.8": "fixed@3b9633d0",
+        "26.1.2": "fixed@3b9633d0",
+        "26.2": "fixed@3b9633d0",
+        "26.3": "fixed@3b9633d0"
       },
       "title": "EcaBossBarRenderer.drawRenderType (boss bar with a RenderType and no texture) crashes the client for a RenderType whose format has UV1 (NEW_ENTITY, every entity* type): the bufferSource quad never sets UV1, so BufferBuilder throws 'Missing elements in vertex: UV1'"
+    },
+    {
+      "files": [
+        "src/main/java/net/eca/util/EntityUtil.java"
+      ],
+      "id": "ECA-050",
+      "lowest": "26.3",
+      "notes": "found by the round at 26.3 (review)",
+      "override": null,
+      "rubric": {
+        "failure": "functional",
+        "reach": "feature",
+        "visibility": "rare",
+        "workaround": true
+      },
+      "severity": "S3",
+      "source": "review",
+      "status": {
+        "26.3": "open"
+      },
+      "title": "26.3: EntityUtil.hurt zeroes Entity.invulnerableTime (now temporary invulnerability) instead of LivingEntity.damageCooldownTime (1.21's hurt cooldown)"
+    },
+    {
+      "files": [
+        "src/main/java/net/eca/util/EntityUtil.java"
+      ],
+      "id": "ECA-051",
+      "lowest": "26.3",
+      "notes": "found by the round at 26.3 (fix)",
+      "override": null,
+      "rubric": {
+        "failure": "functional",
+        "reach": "feature",
+        "visibility": "rare",
+        "workaround": false
+      },
+      "severity": "S3",
+      "source": "review",
+      "status": {
+        "26.3": "fixed@7864ecd4"
+      },
+      "title": "EntityUtil.hurt clears Entity.invulnerableTime (26.3 temporary invulnerability) instead of LivingEntity.damageCooldownTime (the 1.21 hurt cooldown)"
     }
   ],
   "schema": 1
