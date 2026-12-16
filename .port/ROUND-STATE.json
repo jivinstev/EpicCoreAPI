@@ -6241,17 +6241,19 @@
     "id": "TheLastSword@1.21.10:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 011a2e4d5120",
+    "note": "runs again: code committed after the gated commit 84271227f9df (.port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797454620.3431604,
      "gated_head": "84271227f9df7ea0745a8a7fabbd4371947ae3da",
      "head_after": "011a2e4d5120836d4db9a8bc4cbac5ac4a5fe0b8",
-     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.10_gates.log"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.10_gates.log",
+     "regated_for": "1e1e556cc238882cbbc8ba33ceb60e4734d51362",
+     "regated_from": "84271227f9df7ea0745a8a7fabbd4371947ae3da"
     },
     "started": "2026-12-16T20:57:00Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.10"
    },
@@ -6324,13 +6326,19 @@
      "jivinstev/TheLastSword#1.21.10"
     ],
     "extra": {},
+    "finished": "2026-12-16T21:10:47Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.10:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit 84271227f9df (.port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.10_pr.log"
+    },
+    "started": "2026-12-16T21:10:47Z",
     "status": "pending",
     "step": "pr",
     "version": "1.21.10"
@@ -7125,12 +7133,16 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.2:sync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T21:10:47Z",
+    "status": "running",
     "step": "sync",
     "version": "26.2"
    },
@@ -7864,5 +7876,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:10:44Z"
+ "updated_at": "2026-12-16T21:10:47Z"
 }
