@@ -8398,14 +8398,20 @@
      "jivinstev/TheLastSword#26.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T23:02:12Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.3:ci",
     "kind": "tool",
     "lock": false,
+    "note": "PR #158 CI green (Port CI run 49925735615)",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_ci.log",
+     "run_id": 49925735615
+    },
+    "started": "2026-12-16T22:54:04Z",
+    "status": "ok",
     "step": "ci",
     "version": "26.3"
    },
@@ -8537,5 +8543,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:54:02Z"
+ "updated_at": "2026-12-16T23:02:12Z"
 }
