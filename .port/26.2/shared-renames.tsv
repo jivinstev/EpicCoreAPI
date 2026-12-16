@@ -161,6 +161,22 @@ Screen.hasShiftDown	Minecraft.getInstance().hasShiftDown
 re:(?<![\w$.])Screen\.hasControlDown\(\)	net.minecraft.client.Minecraft.getInstance().hasControlDown()
 re:(?<![\w$.])Screen\.hasAltDown\(\)	net.minecraft.client.Minecraft.getInstance().hasAltDown()
 addRenderLayer	withRenderLayer
+# ---- harvested from a 1.21.8 -> 1.21.10 port (1.21.9 API). ServerChunkCache.broadcast / broadcastAndSend are
+# sendToTrackingPlayers / sendToTrackingPlayersAndSelf, same arguments (CATALOG M89; a MIXIN on the per-entity method stays on
+# ChunkMap$TrackedEntity, see its augment). Only the getChunkSource() receiver: TrackedEntity.broadcast has its own new name.
+re:getChunkSource\(\)\.broadcast\(	getChunkSource().sendToTrackingPlayers(
+re:getChunkSource\(\)\.broadcastAndSend\(	getChunkSource().sendToTrackingPlayersAndSelf(
+# minecraft:chain is minecraft:iron_chain (DataFixers schema 4541; CATALOG V85). `\b` keeps CHAIN_COMMAND_BLOCK whole, and the
+# closing quote keeps "minecraft:chain_command_block" whole. Data files and a mod's own stored data are not Java: V85's augment.
+re:\bBlocks\.CHAIN\b	Blocks.IRON_CHAIN
+re:"minecraft:chain"	"minecraft:iron_chain"
+# ---- 1.21.9: authlib 7 makes GameProfile a record (id(), name(), properties(); read from authlib 7.0.61's GameProfile,
+# 1.21.10's): getName()/getId()/getProperties() are gone. Matched on ANY receiver of getGameProfile() (a player, a
+# server player, a profile holder: a row for named receivers only missed `sp.`), never on a bare getName(), which most
+# classes have. Player.getGameProfile() itself is still there on 1.21.10 and 26.3, so the nearer tables need no row of their own.
+re:\.getGameProfile\(\)\.getName\(\)	.getGameProfile().name()
+re:\.getGameProfile\(\)\.getId\(\)	.getGameProfile().id()
+re:\.getGameProfile\(\)\.getProperties\(\)	.getGameProfile().properties()
 #!strict
 # ---- shared 1.21.8
 # Shared fork-layer rename table: NeoForge 1.21.5 -> 1.21.8 (Minecraft 1.21.8; NeoForge 21.8; FML 9). Applied FIRST (nearest
@@ -218,6 +234,19 @@ re:(\bextends\s+[\w$.]*Screen\b(?:(?!public void render\(GuiGraphics\b)[\s\S])*?
 # (CATALOG M75). Write it opaque: 0xRRGGBB -> 0xFFRRGGBB, only where the literal is a whole argument of one of those
 # calls (followed by `,` or `)`). A COMPUTED colour (a variable, a mix) is the fork's: wrap it in ARGB.opaque(...).
 re:(\.(?:drawString|drawCenteredString|drawWordWrap)\([^;]*?,\s*)0x([0-9A-Fa-f]{6})(\s*[,)])	\g<1>0xFF\2\3
+# ---- 1.21.6: WorldVersion's accessors are record-style: getName() -> name() (and getDataVersion() -> dataVersion(),
+# getPackVersion(type) -> packVersion(type), CATALOG M101). Anchored on getCurrentVersion() so an unrelated getName() is untouched.
+re:\bgetCurrentVersion\(\)\.getName\(\)	getCurrentVersion().name()
+re:\bgetCurrentVersion\(\)\.getDataVersion\(\)	getCurrentVersion().dataVersion()
+re:\bgetCurrentVersion\(\)\.getPackVersion\(	getCurrentVersion().packVersion(
+# ---- 1.21.6: GuiGraphics no longer draws a tooltip on the spot; it is queued for the end of the frame. renderTooltip(font,
+# ...) / renderComponentTooltip(font, ...) -> setTooltipForNextFrame / setComponentTooltipForNextFrame with the same
+# arguments (the Component, ItemStack, List<Component>+Optional and List<FormattedCharSequence> overloads all carry over).
+# Anchored on a first argument that is a font, so a mod's own renderTooltip(GuiGraphics, ...) method is left alone. The
+# ClientTooltipPositioner overload gained a boolean, and Screen.setTooltipForNextRenderPass(...) is gone with no
+# argument-for-argument successor (it needs the GuiGraphics and the mouse position): both are the fork's to write.
+re:\.renderTooltip\(\s*((?:this\.|[\w$]+\.)?font(?:\(\))?\s*,)	.setTooltipForNextFrame(\1
+re:\.renderComponentTooltip\(\s*((?:this\.|[\w$]+\.)?font(?:\(\))?\s*,)	.setComponentTooltipForNextFrame(\1
 #!strict
 # ---- shared 1.21.5
 # Shared rows for a fork layer's 1.21.5 target (and every later one that inherits it).
@@ -359,6 +388,21 @@ re:"([a-z0-9_.-]+):geo/([\w/.-]+?)\.geo\.json"	"\1:\2"
 re:"([a-z0-9_.-]+):animations/([\w/.-]+?)\.animation\.json"	"\1:\2"
 re:"geo/"\s*\+\s*([\w.()]+)\s*\+\s*"\.geo\.json"	\1
 re:"animations/"\s*\+\s*([\w.()]+)\s*\+\s*"\.animation\.json"	\1
+# ---- 1.21.5: ClickEvent and HoverEvent are interfaces with a record per action (the Action enum is no longer an argument,
+# it is the type you construct). The ClickEvent rows are the 26.2 table's (X138: any balanced argument, the bare `Action.X`
+# a nested import produces, every action); found missing here by a 1.21.8 -> 1.21.1 downport whose 1.21.1 spelling had to
+# come back up through this rung.
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.SUGGEST_COMMAND,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.SuggestCommand(\1)
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.RUN_COMMAND,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.RunCommand(\1)
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.OPEN_URL,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.OpenUrl(java.net.URI.create(\1))
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.OPEN_FILE,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.OpenFile(\1)
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.COPY_TO_CLIPBOARD,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.CopyToClipboard(\1)
+re:new ClickEvent\(\s*(?:ClickEvent\.)?Action\.CHANGE_PAGE,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new ClickEvent.ChangePage(Integer.parseInt(\1))
+# HoverEvent: SHOW_TEXT takes the same Component, SHOW_ENTITY the same EntityTooltipInfo; SHOW_ITEM's 1.21.1 ItemStackInfo
+# wrapper is gone (ShowItem takes the ItemStack), so only the `new HoverEvent.ItemStackInfo(stack)` form is rewritten.
+re:new HoverEvent\(\s*(?:HoverEvent\.)?Action\.SHOW_TEXT,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new HoverEvent.ShowText(\1)
+re:new HoverEvent\(\s*(?:HoverEvent\.)?Action\.SHOW_ENTITY,\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)	new HoverEvent.ShowEntity(\1)
+re:new HoverEvent\(\s*(?:HoverEvent\.)?Action\.SHOW_ITEM,\s*new (?:HoverEvent\.)?ItemStackInfo\(\s*((?:[^()]|\((?:[^()]|\([^()]*\))*\))*?)\s*\)\s*\)	new HoverEvent.ShowItem(\1)
 #!strict
 # ---- shared 1.21.4
 # Shared fork-layer rename table: NeoForge 1.21.3 -> 1.21.4 (Minecraft 1.21.4; NeoForge 21.4). Applied AFTER the
@@ -395,6 +439,10 @@ re:(method = "renderScreenEffect"[^;{]*?\(\s*Minecraft \w+,\s*PoseStack \w+,)(\s
 # NOT on 26.3: NeoForge 26.3 has no NeoForgeRenderTypes.getItemLayeredTranslucent (cannot find symbol); vanilla's
 # RenderTypes.entityTranslucentCull(texture) is back there (RenderPipelines.ENTITY_TRANSLUCENT_CULL, culled). CATALOG M73.
 re:\bRenderType\.entityTranslucentCull\(	net.neoforged.neoforge.client.NeoForgeRenderTypes.getItemLayeredTranslucent(
+# ---- 1.21.4: SkinManager.getOrLoad(GameProfile) returns CompletableFuture<Optional<PlayerSkin>> (1.21.1-1.21.3: <PlayerSkin>).
+# The 1.21.1 idiom, a one-line expression lambda handed the skin, is wrapped so the lambda runs only when there is one
+# (measured: 21.3.100 has the old type, 21.4.161 the new). A method reference or a block lambda is the fork's to write.
+re:(?m)\.getOrLoad\(([^()\n]*(?:\([^()\n]*\)[^()\n]*)*)\)\.thenAccept\(\s*(\w+)\s*->\s*(.+?)\);[ \t]*$	.getOrLoad(\1).thenAccept(mv$\2 -> mv$\2.ifPresent(\2 -> \3));
 #!strict
 # ---- shared 1.21.3
 # Shared fork-layer rename table: NeoForge 1.21.1 -> 1.21.3 (Minecraft 1.21.2 API; NeoForge 21.3).
