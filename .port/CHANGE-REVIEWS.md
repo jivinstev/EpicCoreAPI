@@ -61,3 +61,5 @@ commit_current). Written by the keep-current round driver; a union record.
 | `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | 4f61eac3a90be614da7b6df7ee126ba7cf8c1a46 | de41e30db80b31ccf4d2178691cbf8c37788f265 | ok | jivinstev/EpicCoreAPI 1.21.4, round 2026-12-16 |
 | `build.gradle` | 6356372ba1cd4c5e83a765441421b5e7d0d0e0b9 | 58fc837694af993ae839a0380a1a3d6071766f00 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-12-16 |
 | `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | 4f61eac3a90be614da7b6df7ee126ba7cf8c1a46 | de41e30db80b31ccf4d2178691cbf8c37788f265 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-12-16 |
+| `.port/1.21.8/shared-renames.tsv` | a5ed1479b425815df0742430e11f70bc30e607ea | 2cd6c45a9f6a76900cd7a433dbb504b4018e11b7 | ok | jivinstev/EpicCoreAPI 1.21.8, round 2026-12-16 |
+| `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | 96926cce20467802677763987305b3499dc9e840 | d4fcba1d62166b9d6ec1e87d745bcbf5b5400d17 | ok | jivinstev/EpicCoreAPI 1.21.8, round 2026-12-16 |
