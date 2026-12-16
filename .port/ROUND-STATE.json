@@ -2025,7 +2025,7 @@
     "id": "EpicCoreAPI@1.21.5:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records a7836f54a0d5 before, records 5edecf95702e",
+    "note": "runs again: EpicCoreAPI@1.21.5_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "ci_record": true,
@@ -2035,7 +2035,7 @@
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.5_gates.log"
     },
     "started": "2026-12-16T18:01:03Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.5"
    },
@@ -2056,13 +2056,13 @@
     "id": "EpicCoreAPI@1.21.5:freeze",
     "kind": "tool",
     "lock": false,
-    "note": "freeze moved (unchanged); 2 reviewed change(s) recorded",
+    "note": "runs again: EpicCoreAPI@1.21.5_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.5_freeze.log"
     },
     "started": "2026-12-16T18:29:06Z",
-    "status": "ok",
+    "status": "pending",
     "step": "freeze",
     "version": "1.21.5"
    },
@@ -2112,7 +2112,7 @@
     "id": "EpicCoreAPI@1.21.5:pr",
     "kind": "tool",
     "lock": false,
-    "note": "#152 (keep-current/2026-12-16-1.21.5 -> neoforge-1.21.5)",
+    "note": "runs again: EpicCoreAPI@1.21.5_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.5_pr.log",
@@ -2121,7 +2121,7 @@
      "work": "keep-current/2026-12-16-1.21.5"
     },
     "started": "2026-12-16T18:29:53Z",
-    "status": "ok",
+    "status": "pending",
     "step": "pr",
     "version": "1.21.5"
    },
@@ -2133,20 +2133,21 @@
     "dirs": [
      "jivinstev/EpicCoreAPI#1.21.5"
     ],
+    "dispatched": "2026-12-16T18:34:04Z",
     "extra": {},
     "finished": "2026-12-16T18:34:01Z",
-    "fixes": 0,
+    "fixes": 1,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.5:ci",
     "kind": "tool",
     "lock": false,
-    "note": "PR #152 CI: Port CI (NeoForge 21.5.98 (Minecraft 1.21.5)) pull_request failure https://github.com/jivinstev/EpicCoreAPI/actions/runs/49872523372",
+    "note": "runs again: EpicCoreAPI@1.21.5_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.5_ci.log"
     },
-    "started": "2026-12-16T18:29:58Z",
-    "status": "failed",
+    "started": "2026-12-16T18:34:04Z",
+    "status": "pending",
     "step": "ci",
     "version": "1.21.5"
    },
@@ -2167,6 +2168,7 @@
     "id": "EpicCoreAPI@1.21.5:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
+    "note": "runs again: EpicCoreAPI@1.21.5_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {},
     "status": "pending",
@@ -7143,5 +7145,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:34:02Z"
+ "updated_at": "2026-12-16T18:34:44Z"
 }
