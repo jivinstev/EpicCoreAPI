@@ -1769,12 +1769,19 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 2316,
+    "pstart": "32810",
+    "result": {
+     "dispatched_at": "2026-12-16T17:55:14Z",
+     "dispatched_for": 49862139223
+    },
+    "started": "2026-12-16T17:55:12Z",
+    "status": "running",
     "step": "depgate",
     "version": "1.21.4"
    },
@@ -1864,23 +1871,20 @@
      "from": "1.21.4",
      "head_cascade": false
     },
-    "finished": "2026-12-16T17:40:29Z",
+    "finished": "2026-12-16T17:58:10Z",
     "fixes": 1,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.5:mergeup",
     "kind": "tool",
     "lock": false,
-    "note": "fixed by EpicCoreAPI@1.21.5_mergeup+fix; runs again",
+    "note": "1.21.4 merged into neoforge-1.21.5, A/B green",
     "phase": "upstream",
-    "pid": 2316,
-    "pstart": "32810",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.5_mergeup.log",
-     "pre_merge": "3c9a2c35db6e845ae05036a7b88f4cde20003e72"
+     "pre_merge": null
     },
     "started": "2026-12-16T17:51:54Z",
-    "status": "running",
+    "status": "ok",
     "step": "mergeup",
     "version": "1.21.5"
    },
@@ -6965,5 +6969,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:55:10Z"
+ "updated_at": "2026-12-16T17:58:10Z"
 }
