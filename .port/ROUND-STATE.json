@@ -1449,20 +1449,20 @@
      "from": "1.21.3",
      "head_cascade": false
     },
+    "finished": "2026-12-16T17:27:40Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:mergeup",
     "kind": "tool",
     "lock": false,
+    "note": "1.21.3 merged into neoforge-1.21.4, A/B green",
     "phase": "upstream",
-    "pid": 2316,
-    "pstart": "32810",
     "result": {
-     "pre_merge": "b01ddf012c0911e430e02a43042164a224a15c4c"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.4_mergeup.log",
+     "pre_merge": null
     },
     "started": "2026-12-16T17:19:15Z",
-    "status": "running",
+    "status": "ok",
     "step": "mergeup",
     "version": "1.21.4"
    },
@@ -6807,5 +6807,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:21:17Z"
+ "updated_at": "2026-12-16T17:27:40Z"
 }
