@@ -3269,14 +3269,21 @@
     "extra": {
      "from": "neoforge-1.21.10"
     },
+    "finished": "2026-12-16T20:47:35Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.11:resync",
     "kind": "tool",
     "lock": false,
+    "note": "neoforge-1.21.10 brought up again: nothing shipped changed",
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.11_resync.log",
+     "moved": [],
+     "pre_merge": null
+    },
+    "started": "2026-12-16T20:47:33Z",
+    "status": "ok",
     "step": "resync",
     "version": "1.21.11"
    },
@@ -4118,13 +4125,15 @@
      "jivinstev/EpicCoreAPI#26.3",
      "jivinstev/EpicCoreAPI!git"
     ],
+    "dispatched": "2026-12-16T20:47:33Z",
     "extra": {
      "decisions_file": false,
      "from": "26.2",
      "head_cascade": false
     },
     "finished": "2026-12-16T20:47:31Z",
-    "fixes": 0,
+    "fixes": 1,
+    "fixing": true,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@26.3:mergeup",
     "kind": "tool",
@@ -4135,8 +4144,8 @@
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.3_mergeup.log",
      "pre_merge": "5d26e93cb4bfd1e041fa037219227965f1c89bdf"
     },
-    "started": "2026-12-16T20:29:08Z",
-    "status": "failed",
+    "started": "2026-12-16T20:47:33Z",
+    "status": "running",
     "step": "mergeup",
     "version": "26.3"
    },
@@ -7717,5 +7726,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:47:31Z"
+ "updated_at": "2026-12-16T20:47:35Z"
 }
