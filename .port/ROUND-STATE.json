@@ -948,17 +948,23 @@
     ],
     "dispatched": "2026-12-16T16:45:36Z",
     "extra": {},
+    "finished": "2026-12-16T16:47:18Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.1:review",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "review",
-    "pstart": "32810",
-    "result": {},
+    "result": {
+     "blocking": [],
+     "commits": [],
+     "fixed": [],
+     "not_ok": 0,
+     "summary": "$ROUND_DIR/round/summaries/EpicCoreAPI@1.21.1_review.md"
+    },
     "started": "2026-12-16T16:45:36Z",
-    "status": "running",
+    "status": "ok",
     "step": "review",
     "version": "1.21.1"
    },
@@ -971,14 +977,16 @@
      "jivinstev/EpicCoreAPI"
     ],
     "extra": {},
+    "finished": "2026-12-16T16:47:18Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.1:fix",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "fix",
     "version": "1.21.1"
    },
@@ -991,14 +999,16 @@
      "jivinstev/EpicCoreAPI"
     ],
     "extra": {},
+    "finished": "2026-12-16T16:47:18Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.1:recheck",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "recheck",
     "version": "1.21.1"
    },
@@ -6705,5 +6715,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T16:45:56Z"
+ "updated_at": "2026-12-16T16:47:18Z"
 }
