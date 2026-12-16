@@ -2812,28 +2812,25 @@
      "jivinstev/EpicCoreAPI#1.21.10"
     ],
     "extra": {},
-    "finished": "2026-12-16T18:59:45Z",
+    "finished": "2026-12-16T20:18:25Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.10:gates",
     "kind": "tool",
     "lock": true,
-    "note": "runs again: code committed after the gated commit 0e5506e38828 (.port/1.21.10/INVENTORY-CHECK.json, .port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
+    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record)",
     "phase": "overhead",
-    "pid": 27618,
-    "pstart": "737550",
     "result": {
      "ci_record": true,
-     "gated_at": 1797447198.4463944,
-     "gated_head": "0e5506e38828ce54ad35202c3426d8abc943bc62",
-     "head_after": "2484f63c7922fc77ce69be6926efe1f066416e47",
+     "gated_at": 1797451517.5062728,
+     "gated_head": "636104dedf53d60008b1c2f18b5dd8531b3d7cf3",
+     "head_after": "636104dedf53d60008b1c2f18b5dd8531b3d7cf3",
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_gates.log",
      "regated_for": "636104dedf53d60008b1c2f18b5dd8531b3d7cf3",
      "regated_from": "0e5506e38828ce54ad35202c3426d8abc943bc62"
     },
     "started": "2026-12-16T20:05:17Z",
-    "status": "running",
+    "status": "ok",
     "step": "gates",
     "version": "1.21.10"
    },
@@ -7576,5 +7573,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:15:14Z"
+ "updated_at": "2026-12-16T20:18:25Z"
 }
