@@ -5785,17 +5785,19 @@
     "id": "TheLastSword@1.21.8:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 1d2f1440a3ec",
+    "note": "runs again: code committed after the gated commit 46af4a230751 (.port/1.21.5/branch.properties): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797453621.7711728,
      "gated_head": "46af4a230751646b1eb1ad39591d168f57fc7b43",
      "head_after": "1d2f1440a3ec83e0fd3a33e787ef294aed57bb1b",
-     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_gates.log"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_gates.log",
+     "regated_for": "e8bb587c41fde3b1a5bb49cf84b9c2bdf473c975",
+     "regated_from": "46af4a230751646b1eb1ad39591d168f57fc7b43"
     },
     "started": "2026-12-16T20:40:21Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.8"
    },
@@ -5868,13 +5870,19 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:53:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit 46af4a230751 (.port/1.21.5/branch.properties): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_pr.log"
+    },
+    "started": "2026-12-16T20:53:38Z",
     "status": "pending",
     "step": "pr",
     "version": "1.21.8"
@@ -6043,12 +6051,16 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.10:repin",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T20:53:38Z",
+    "status": "running",
     "step": "repin",
     "version": "1.21.10"
    },
@@ -7744,5 +7756,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:53:36Z"
+ "updated_at": "2026-12-16T20:53:39Z"
 }
