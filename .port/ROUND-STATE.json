@@ -1192,12 +1192,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.3:reviewref",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 2316,
+    "pstart": "32810",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T17:19:02Z",
+    "status": "running",
     "step": "reviewref",
     "version": "1.21.3"
    },
@@ -1397,18 +1401,20 @@
       ".port/1.21.4/shared-renames.tsv"
      ]
     },
+    "finished": "2026-12-16T17:19:12Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:sync",
     "kind": "tool",
     "lock": false,
+    "note": "sync-shared committed b01ddf012c09 on neoforge-1.21.4",
     "phase": "upstream",
-    "pid": 2316,
-    "pstart": "32810",
-    "result": {},
+    "result": {
+     "commit": "b01ddf012c0911e430e02a43042164a224a15c4c",
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.4_sync.log"
+    },
     "started": "2026-12-16T17:18:59Z",
-    "status": "running",
+    "status": "ok",
     "step": "sync",
     "version": "1.21.4"
    },
@@ -6778,5 +6784,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:19:00Z"
+ "updated_at": "2026-12-16T17:19:12Z"
 }
