@@ -4367,20 +4367,20 @@
      "from": "neoforge-1.21.1",
      "head_cascade": true
     },
+    "finished": "2026-12-16T18:15:42Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.4:mergeup",
     "kind": "tool",
     "lock": false,
+    "note": "neoforge-1.21.1 merged into neoforge-1.21.4, A/B green",
     "phase": "upstream",
-    "pid": 2316,
-    "pstart": "32810",
     "result": {
-     "pre_merge": "c5793f70cf804949f3917028fea267f1410a7df4"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.4_mergeup.log",
+     "pre_merge": null
     },
     "started": "2026-12-16T18:04:48Z",
-    "status": "running",
+    "status": "ok",
     "step": "mergeup",
     "version": "1.21.4"
    },
@@ -7050,5 +7050,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:10:03Z"
+ "updated_at": "2026-12-16T18:15:42Z"
 }
