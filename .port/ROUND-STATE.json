@@ -2818,17 +2818,19 @@
     "id": "EpicCoreAPI@1.21.10:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 0e5506e38828 before, records 2484f63c7922",
+    "note": "runs again: code committed after the gated commit 0e5506e38828 (.port/1.21.10/INVENTORY-CHECK.json, .port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797447198.4463944,
      "gated_head": "0e5506e38828ce54ad35202c3426d8abc943bc62",
      "head_after": "2484f63c7922fc77ce69be6926efe1f066416e47",
-     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_gates.log"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_gates.log",
+     "regated_for": "636104dedf53d60008b1c2f18b5dd8531b3d7cf3",
+     "regated_from": "0e5506e38828ce54ad35202c3426d8abc943bc62"
     },
     "started": "2026-12-16T18:53:18Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.10"
    },
@@ -2899,13 +2901,19 @@
      "jivinstev/EpicCoreAPI#1.21.10"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:04:52Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.10:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit 0e5506e38828 (.port/1.21.10/INVENTORY-CHECK.json, .port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_pr.log"
+    },
+    "started": "2026-12-16T20:04:51Z",
     "status": "pending",
     "step": "pr",
     "version": "1.21.10"
@@ -2947,6 +2955,7 @@
     "id": "EpicCoreAPI@1.21.10:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
+    "note": "runs again: code committed after the gated commit 0e5506e38828 (.port/1.21.10/INVENTORY-CHECK.json, .port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {},
     "status": "pending",
@@ -3389,17 +3398,20 @@
     "finished": "2026-12-16T19:34:35Z",
     "fixes": 1,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.1.2:mergeup",
     "kind": "tool",
     "lock": false,
     "note": "fixed by EpicCoreAPI@26.1.2_mergeup+fix; runs again",
     "phase": "upstream",
+    "pid": 27618,
+    "pstart": "737550",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.1.2_mergeup.log",
      "pre_merge": "5a7cfaca7c5f397cf2cf2c0d8f797f96428a0610"
     },
-    "started": "2026-12-16T19:34:37Z",
-    "status": "pending",
+    "started": "2026-12-16T20:04:51Z",
+    "status": "running",
     "step": "mergeup",
     "version": "26.1.2"
    },
@@ -7503,5 +7515,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:04:49Z"
+ "updated_at": "2026-12-16T20:04:52Z"
 }
