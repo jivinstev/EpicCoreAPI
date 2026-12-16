@@ -4067,20 +4067,21 @@
     "extra": {
      "from": "neoforge-26.1.2"
     },
+    "finished": "2026-12-16T21:45:30Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@26.2:resync",
     "kind": "tool",
     "lock": false,
+    "note": "neoforge-26.1.2 brought up again: nothing shipped changed",
     "phase": "upstream",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
-     "pre_merge": "5df977eb35a710bedd1093fbd6d32e84fcf351a1"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_resync.log",
+     "moved": [],
+     "pre_merge": null
     },
     "started": "2026-12-16T21:45:27Z",
-    "status": "running",
+    "status": "ok",
     "step": "resync",
     "version": "26.2"
    },
@@ -8106,5 +8107,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:45:28Z"
+ "updated_at": "2026-12-16T21:45:30Z"
 }
