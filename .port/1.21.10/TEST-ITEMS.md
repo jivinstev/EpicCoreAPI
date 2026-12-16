@@ -49,7 +49,6 @@ version because no gate judges it. The fork-versions skill's step 11 turns them 
 - changed: `src/main/java/net/eca/mixin/LivingEntityRendererMixin.java` (mixin, client)
 - changed: `src/main/java/net/eca/network/BossShowStartPacket.java`
 - changed: `src/main/java/net/eca/util/EntityUtil.java`
-- changed: `src/main/java/net/eca/util/ResurrectionManager.java`
 - changed: `src/main/java/net/eca/util/bossshow/BossShowEditorSessionManager.java`
 - changed: `src/main/java/net/eca/util/bossshow/BossShowManager.java`
 - changed: `src/main/java/net/eca/util/reflect/UnsafeUtil.java`
