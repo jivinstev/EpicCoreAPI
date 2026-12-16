@@ -7755,25 +7755,25 @@
      "jivinstev/TheLastSword#26.2"
     ],
     "extra": {},
-    "finished": "2026-12-16T22:28:29Z",
+    "finished": "2026-12-16T22:29:41Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.2:gates",
     "kind": "tool",
     "lock": true,
-    "note": "runs again: code committed after the gated commit 99385f497704 (.port/1.21.10/branch.properties, .port/1.21.11/branch.properties, .port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
+    "note": "build and Gate A/B green (reused from 99385f497704); Gate C is the PR's CI (the gate of record)",
     "phase": "overhead",
     "result": {
      "ci_record": true,
-     "gated_at": 1797459812.4526124,
-     "gated_head": "99385f497704a7eb14925aa3cca183c6577b1c95",
-     "head_after": "fbaf980d02da9f97c0974aedad81f56f0f6eda39",
+     "gated_at": 1797460181.589859,
+     "gated_head": "e9d6d69dbbae3ef7618aa4bc267d35612b45911c",
+     "head_after": "e9d6d69dbbae3ef7618aa4bc267d35612b45911c",
      "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_gates.log",
      "regated_for": "e9d6d69dbbae3ef7618aa4bc267d35612b45911c",
      "regated_from": "99385f497704a7eb14925aa3cca183c6577b1c95"
     },
-    "started": "2026-12-16T22:23:32Z",
-    "status": "pending",
+    "started": "2026-12-16T22:29:41Z",
+    "status": "ok",
     "step": "gates",
     "version": "26.2"
    },
@@ -8385,5 +8385,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:29:39Z"
+ "updated_at": "2026-12-16T22:29:41Z"
 }
