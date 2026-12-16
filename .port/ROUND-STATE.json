@@ -186,7 +186,7 @@
   "week": "2026-12-15"
  },
  "host": "vm",
- "pid": 1843,
+ "pid": 2316,
  "schema": 1,
  "state": {
   "allow": [
@@ -756,6 +756,7 @@
     "dirs": [
      "jivinstev/TheLastSword"
     ],
+    "dispatched": "2026-12-16T16:31:39Z",
     "extra": {
      "ask": [
       {
@@ -783,12 +784,15 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.1:lowest",
     "kind": "agent",
     "lock": false,
     "phase": "backlog",
+    "pstart": "32810",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T16:31:39Z",
+    "status": "running",
     "step": "lowest",
     "version": "1.21.1"
    },
@@ -6634,5 +6638,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T16:31:33Z"
+ "updated_at": "2026-12-16T16:31:59Z"
 }
