@@ -5982,24 +5982,25 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T21:13:17Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.8:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release the_last_sword-1.1.2-fix-fix-mc1.21.8-r9",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
      "after_merge": [],
      "dispatched_at": "2026-12-16T21:03:06Z",
      "dispatching_at": "2026-12-16T21:03:06Z",
      "from_run": 49902367526,
-     "released_sha": "fa17b7741937e0c083274cf2b71d8e45342712f6"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_release.log",
+     "released_sha": "fa17b7741937e0c083274cf2b71d8e45342712f6",
+     "tag": "the_last_sword-1.1.2-fix-fix-mc1.21.8-r9"
     },
     "started": "2026-12-16T21:03:04Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "1.21.8"
    },
@@ -7892,5 +7893,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:12:57Z"
+ "updated_at": "2026-12-16T21:13:17Z"
 }
