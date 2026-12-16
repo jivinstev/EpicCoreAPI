@@ -8278,14 +8278,23 @@
      "jivinstev/TheLastSword#26.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T22:53:42Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.3:gates",
     "kind": "tool",
     "lock": true,
+    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 0f0f4915dea8",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "ci_record": true,
+     "gated_at": 1797461346.7503564,
+     "gated_head": "0c02f39abfbe9a64fff7eff5f12888b9ba71a8e1",
+     "head_after": "0f0f4915dea814b010dd6fea0ec0bf2c0ea3fcec",
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_gates.log"
+    },
+    "started": "2026-12-16T22:49:06Z",
+    "status": "ok",
     "step": "gates",
     "version": "26.3"
    },
@@ -8505,5 +8514,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:49:04Z"
+ "updated_at": "2026-12-16T22:53:42Z"
 }
