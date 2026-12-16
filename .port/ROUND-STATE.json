@@ -1,0 +1,6638 @@
+{
+ "frozen": {
+  "carried_from": 146,
+  "deadline": "2026-12-16T08:26-08:00",
+  "decisions": [
+   {
+    "by": "default",
+    "choice": "patch",
+    "fork": "jivinstev/TheLastSword",
+    "id": "14e150d578b6",
+    "reason": ""
+   }
+  ],
+  "forks": [
+   {
+    "added": [],
+    "adopt": [],
+    "adopt_ticks": {
+     "A030c464272": false,
+     "A07ce30c944": false,
+     "A30284fec3f": false,
+     "A45a47f8e50": false,
+     "A48312ff7ab": false,
+     "A5163e62366": false,
+     "A7e76e31459": false,
+     "Ab0addba626": false,
+     "Ada6c371af8": false,
+     "Adf80dcddc2": false,
+     "Aeb7d945e46": false,
+     "Aec5c8e333d": false
+    },
+    "cascade": {
+     "decisions": [],
+     "range": "neoforge-1.21.1..26.3"
+    },
+    "dep_bumps": [],
+    "dep_kept": [],
+    "dep_ticks": {},
+    "fixes": [
+     {
+      "at": "1.21.1",
+      "cascade": "python3 tools/fork-branches.py cascade --repo <checkout> neoforge-1.21.1..26.3",
+      "how": "on the head neoforge-1.21.1; the head cascade carries it",
+      "id": "ECA-049"
+     }
+    ],
+    "head": "neoforge-1.21.1",
+    "head_cascade": true,
+    "removed": [],
+    "repo": "jivinstev/EpicCoreAPI",
+    "role": "library",
+    "selected": [
+     "ECA-049"
+    ],
+    "take_authors": false,
+    "take_authors_by": "nothing to take (no new or untaken authors' commits)",
+    "ticks": {
+     "ECA-046": false,
+     "ECA-047": false,
+     "ECA-049": true
+    },
+    "upstream": "https://github.com/CJiangqiu/EpicCoreAPI",
+    "upstream_branch": "master",
+    "upstream_commit": "abf76702b29f91f538a9db6d4f635434deadb850"
+   },
+   {
+    "added": [],
+    "adopt": [],
+    "adopt_ticks": {
+     "A476fabfdd9": false,
+     "A4892f7fc1f": false,
+     "A48d7a30ab4": false,
+     "A718a9e7697": false,
+     "A8d360270e4": false,
+     "A8dd18c5f0e": false,
+     "Ac55c4dbfc1": false,
+     "Acbe567e34f": false,
+     "Ae0aaf33ad6": false
+    },
+    "cascade": {
+     "decisions": [
+      {
+       "by": "default",
+       "choice": "patch",
+       "file": "src/main/resources/META-INF/accesstransformer.cfg",
+       "id": "14e150d578b6",
+       "reason": "",
+       "recommended": "patch",
+       "versions": [
+        "26.3"
+       ]
+      }
+     ],
+     "range": "neoforge-1.21.1..26.3"
+    },
+    "dep_bumps": [],
+    "dep_kept": [
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "D6",
+     "D7",
+     "D8",
+     "D9",
+     "D10",
+     "D11",
+     "D12",
+     "D13",
+     "D14",
+     "D15",
+     "D16",
+     "D17",
+     "D18",
+     "D19",
+     "D20",
+     "D21",
+     "D22",
+     "D23",
+     "D24",
+     "D25"
+    ],
+    "dep_ticks": {
+     "1.21.1 curse.maven:curios-309927 maven.modrinth:vvuO3ImH:8lywiRts": false,
+     "1.21.1 curse.maven:geckolib-388172 maven.modrinth:8BmcQJ2H:k7D9pAsm": false,
+     "1.21.1 curse.maven:irons-lib-1492763 maven.modrinth:9nfaJPtX:UhUo5Pkj": false,
+     "1.21.1 curse.maven:jade-324717 maven.modrinth:nvQzSEkH:j3kLnyzH": false,
+     "1.21.1 curse.maven:jei-238222 maven.modrinth:u6dRKJwZ:Eynzc0hl": false,
+     "1.21.1 curse.maven:just-enough-resources-jer-240630 maven.modrinth:uEfK2CXF:A2G7NFcD": false,
+     "1.21.1 curse.maven:touhou-little-maid-355044 maven.modrinth:R0bDWFAW:OWz8ZVwo": false,
+     "1.21.11 curse.maven:geckolib-388172 maven.modrinth:8BmcQJ2H:pFkSNIOD": false,
+     "1.21.11 curse.maven:jei-238222 maven.modrinth:u6dRKJwZ:Svi1xiWk": false,
+     "1.21.5 curse.maven:lendercataclysm-551586 maven.modrinth:46KJle7n:ZvFa0rJG": false,
+     "1.21.8 curse.maven:jade-324717 maven.modrinth:nvQzSEkH:V5Hbf49Y": false,
+     "26.1.2 curse.maven:curios-309927 maven.modrinth:vvuO3ImH:afbhPndf": false,
+     "26.1.2 curse.maven:geckolib-388172 maven.modrinth:8BmcQJ2H:1MNDO4Vd": false,
+     "26.1.2 curse.maven:irons-lib-1492763 maven.modrinth:9nfaJPtX:YaLDMXYq": false,
+     "26.1.2 curse.maven:jei-238222 maven.modrinth:u6dRKJwZ:dptdI3yM": false,
+     "26.1.2 curse.maven:just-enough-resources-jer-240630 maven.modrinth:uEfK2CXF:1BWbdFFW": false,
+     "26.1.2 curse.maven:spark-361579 maven.modrinth:l6YH9Als:u4Ha0T7H": false,
+     "26.2 curse.maven:curios-309927 maven.modrinth:vvuO3ImH:ocDAvbe8": false,
+     "26.2 curse.maven:geckolib-388172 maven.modrinth:8BmcQJ2H:bJFLNISP": false,
+     "26.2 curse.maven:jei-238222 maven.modrinth:u6dRKJwZ:h2GAr04O": false,
+     "26.2 curse.maven:spark-361579 maven.modrinth:l6YH9Als:u4Ha0T7H": false,
+     "26.3 curse.maven:curios-309927 maven.modrinth:vvuO3ImH:bSnCUKKF": false,
+     "26.3 curse.maven:jei-238222 maven.modrinth:u6dRKJwZ:Hod891eG": false,
+     "26.3 curse.maven:just-enough-resources-jer-240630 maven.modrinth:uEfK2CXF:dureYd3O": false,
+     "26.3 curse.maven:spark-361579 maven.modrinth:l6YH9Als:u4Ha0T7H": false
+    },
+    "fixes": [
+     {
+      "at": "26.3",
+      "cascade": null,
+      "how": "on neoforge-26.3, the newest version: nothing to cascade",
+      "id": "TLS-062"
+     }
+    ],
+    "head": "neoforge-1.21.1",
+    "head_cascade": true,
+    "removed": [],
+    "repo": "jivinstev/TheLastSword",
+    "role": "dependent",
+    "selected": [
+     "TLS-062"
+    ],
+    "take_authors": false,
+    "take_authors_by": "nothing to take (no new or untaken authors' commits)",
+    "ticks": {
+     "TLS-062": true
+    },
+    "upstream": "https://github.com/CJiangqiu/TheLastSword",
+    "upstream_branch": "forge-1.20.1",
+    "upstream_commit": "d20ec4c22f9c4ea511b9d8e62e78ef55d1359b50"
+   }
+  ],
+  "frozen_at": "2026-12-16T16:28:31+00:00",
+  "grades": [],
+  "ignored": [],
+  "issue": 148,
+  "owner": {
+   "login": "jivinstev"
+  },
+  "repo": "jivinstev/EpicCoreAPI",
+  "schema": 1,
+  "week": "2026-12-15"
+ },
+ "host": "vm",
+ "pid": 1843,
+ "schema": 1,
+ "state": {
+  "allow": [
+   "push-version-branches",
+   "pre-release",
+   "merge-fork-prs"
+  ],
+  "config": {
+   "allow": [
+    "push-version-branches",
+    "pre-release",
+    "merge-fork-prs"
+   ],
+   "budget": 3,
+   "forks": [
+    {
+     "automerge": true,
+     "head": "neoforge-1.21.1",
+     "ledger_issues": [],
+     "repo": "jivinstev/EpicCoreAPI",
+     "role": "library",
+     "upstream": "https://github.com/CJiangqiu/EpicCoreAPI",
+     "upstream_branch": "master"
+    },
+    {
+     "automerge": true,
+     "depends_on": [
+      "jivinstev/EpicCoreAPI"
+     ],
+     "head": "neoforge-1.21.1",
+     "ledger_issues": [],
+     "repo": "jivinstev/TheLastSword",
+     "role": "dependent",
+     "upstream": "https://github.com/CJiangqiu/TheLastSword",
+     "upstream_branch": "forge-1.20.1"
+    }
+   ],
+   "migrator_repo": "jivinstev/mc-mod-version-upgrade",
+   "migrator_sha": "0f2c0894d908303add81d657d178c1d39ad91466",
+   "plan_owner": "jivinstev",
+   "round": {
+    "cron": "CRON_TZ=America/Los_Angeles 26 8 * * 3",
+    "name": "keep-current weekly round: jivinstev/EpicCoreAPI, jivinstev/TheLastSword",
+    "time": "08:26",
+    "tz": "America/Los_Angeles",
+    "weekday": "Wednesday"
+   },
+   "schema": 1
+  },
+  "created": "2026-12-16T16:28:48Z",
+  "date": "2026-12-16",
+  "forks": {
+   "jivinstev/EpicCoreAPI": {
+    "automerge": true,
+    "base": "1.21.1",
+    "depends_on": [],
+    "dir": "$FORK_DIR{jivinstev/EpicCoreAPI}",
+    "harvest": [
+     {
+      "commit": "jivinstev/EpicCoreAPI@a6765c9b5230",
+      "line": 4,
+      "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+      "text": "with 1.21.10's F1 fix ported (mc-mod-version-upgrade 3f4022c: setupRenderState loads the key, shader and output target into LegacyGl) (ECA-018, carried from 26.2). Delete once sync-shared brings it to shared/26.3.",
+      "version": "26.3"
+     }
+    ],
+    "head": "neoforge-1.21.1",
+    "kind": "branches",
+    "ledger_issues": [],
+    "library": true,
+    "lowest_check": {
+     "ask": [],
+     "error": null,
+     "moves": {},
+     "recorded": {}
+    },
+    "name": "EpicCoreAPI",
+    "shared": {
+     "1.21.10": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "Ab0addba626",
+        "kind": "helper",
+        "library": "1.21.10",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "A07ce30c944",
+        "kind": "helper",
+        "library": "1.21.10",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/1.21.10/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "6e971146d041dba02a34d77303af1fd32229b75e",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "1.21.11": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "Aec5c8e333d",
+        "kind": "helper",
+        "library": "1.21.11",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "Ada6c371af8",
+        "kind": "helper",
+        "library": "1.21.11",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/1.21.11/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "6e971146d041dba02a34d77303af1fd32229b75e",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "1.21.3": {
+      "adopt": [],
+      "changes": [],
+      "edited": []
+     },
+     "1.21.4": {
+      "adopt": [],
+      "changes": [
+       ".port/1.21.4/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "69510339c715f176d36ccb95144226e22da6348d",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "1.21.5": {
+      "adopt": [],
+      "changes": [
+       ".port/1.21.5/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "6e971146d041dba02a34d77303af1fd32229b75e",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "1.21.8": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "A5163e62366",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "A30284fec3f",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/1.21.8/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "6e971146d041dba02a34d77303af1fd32229b75e",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "26.1.2": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "A030c464272",
+        "kind": "helper",
+        "library": "26.1.2",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "A7e76e31459",
+        "kind": "helper",
+        "library": "26.1.2",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.1.2/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "784d61a2a985931c2bcf6adef925e1e3659eec3d",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "26.2": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "A48312ff7ab",
+        "kind": "helper",
+        "library": "26.2",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "A45a47f8e50",
+        "kind": "helper",
+        "library": "26.2",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.2/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "784d61a2a985931c2bcf6adef925e1e3659eec3d",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       },
+       {
+        "library_blob": "99fb8032fbce576786ed71596a69106b44a4a5e7",
+        "path": "src/main/java/net/eca/mv/MultiBufferSource.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     },
+     "26.3": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "Adf80dcddc2",
+        "kind": "helper",
+        "library": "26.3",
+        "marked_same": true,
+        "path": "src/main/java/net/eca/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": true,
+        "helper": "LegacyRenderType",
+        "id": "Aeb7d945e46",
+        "kind": "helper",
+        "library": "26.3",
+        "marked_same": false,
+        "path": "src/main/java/net/eca/mv/LegacyRenderType.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.3/shared-renames.tsv"
+      ],
+      "edited": [
+       {
+        "library_blob": "784d61a2a985931c2bcf6adef925e1e3659eec3d",
+        "path": "src/main/java/net/eca/mv/ItemStacks.java",
+        "reconcile": false,
+        "what": "helper"
+       },
+       {
+        "library_blob": "9a20dd3a5ef1bb5e3ef1201eb5ff02ac873e4443",
+        "path": "src/main/java/net/eca/mv/MultiBufferSource.java",
+        "reconcile": false,
+        "what": "helper"
+       }
+      ]
+     }
+    },
+    "versions": [
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.8",
+     "1.21.10",
+     "1.21.11",
+     "26.1.2",
+     "26.2",
+     "26.3"
+    ]
+   },
+   "jivinstev/TheLastSword": {
+    "automerge": true,
+    "base": "1.21.1",
+    "depends_on": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "dir": "$FORK_DIR{jivinstev/TheLastSword}",
+    "harvest": [],
+    "head": "neoforge-1.21.1",
+    "kind": "branches",
+    "ledger_issues": [],
+    "library": false,
+    "lowest_check": {
+     "ask": [
+      {
+       "at": "26.3",
+       "files": [
+        ".port/26.3/branch.properties",
+        "gradle.properties"
+       ],
+       "found": [],
+       "id": "TLS-062",
+       "severity": "S1",
+       "unchanged": [],
+       "versions": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.5",
+        "1.21.8",
+        "1.21.10",
+        "1.21.11",
+        "26.1.2",
+        "26.2"
+       ]
+      }
+     ],
+     "error": null,
+     "moves": {},
+     "recorded": {}
+    },
+    "name": "TheLastSword",
+    "shared": {
+     "1.21.10": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A8d360270e4",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/1.21.10/shared-renames.tsv"
+      ],
+      "edited": []
+     },
+     "1.21.11": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A8dd18c5f0e",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/1.21.11/shared-helpers.txt",
+       ".port/1.21.11/shared-renames.tsv",
+       "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+      ],
+      "edited": []
+     },
+     "1.21.4": {
+      "adopt": [],
+      "changes": [
+       ".port/1.21.4/shared-renames.tsv"
+      ],
+      "edited": []
+     },
+     "1.21.5": {
+      "adopt": [],
+      "changes": [
+       ".port/1.21.5/shared-renames.tsv"
+      ],
+      "edited": []
+     },
+     "1.21.8": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A48d7a30ab4",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyGl",
+        "id": "Ac55c4dbfc1",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/LegacyGl.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "LegacyRenderType",
+        "id": "Acbe567e34f",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/LegacyRenderType.java",
+        "same": false
+       },
+       {
+        "ahead": false,
+        "helper": "Owners",
+        "id": "Ae0aaf33ad6",
+        "kind": "helper",
+        "library": "1.21.5",
+        "marked_same": false,
+        "path": "src/main/java/net/the_last_sword/mv/Owners.java",
+        "same": true
+       }
+      ],
+      "changes": [
+       ".port/1.21.8/shared-renames.tsv"
+      ],
+      "edited": []
+     },
+     "26.1.2": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A476fabfdd9",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.1.2/shared-helpers.txt",
+       ".port/26.1.2/shared-renames.tsv",
+       "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+      ],
+      "edited": []
+     },
+     "26.2": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A4892f7fc1f",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.2/shared-helpers.txt",
+       ".port/26.2/shared-renames.tsv",
+       "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+      ],
+      "edited": []
+     },
+     "26.3": {
+      "adopt": [
+       {
+        "ahead": false,
+        "helper": "ClientRefs",
+        "id": "A718a9e7697",
+        "kind": "helper",
+        "library": "1.21.8",
+        "marked_same": true,
+        "path": "src/main/java/net/the_last_sword/mv/ClientRefs.java",
+        "same": false
+       }
+      ],
+      "changes": [
+       ".port/26.3/shared-helpers.txt",
+       ".port/26.3/shared-renames.tsv",
+       "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+      ],
+      "edited": []
+     }
+    },
+    "versions": [
+     "1.21.4",
+     "1.21.5",
+     "1.21.8",
+     "1.21.10",
+     "1.21.11",
+     "26.1.2",
+     "26.2",
+     "26.3"
+    ]
+   }
+  },
+  "frozen": "$ROUND_DIR/round/frozen.json",
+  "items": [
+   {
+    "arg": "",
+    "deps": [],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {
+     "ask": [
+      {
+       "at": "26.3",
+       "files": [
+        ".port/26.3/branch.properties",
+        "gradle.properties"
+       ],
+       "found": [],
+       "id": "TLS-062",
+       "severity": "S1",
+       "unchanged": [],
+       "versions": [
+        "1.21.1",
+        "1.21.4",
+        "1.21.5",
+        "1.21.8",
+        "1.21.10",
+        "1.21.11",
+        "26.1.2",
+        "26.2"
+       ]
+      }
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:lowest",
+    "kind": "agent",
+    "lock": false,
+    "phase": "backlog",
+    "result": {},
+    "status": "pending",
+    "step": "lowest",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:lowest"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:ci-check",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci-check",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:ci-check"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {
+     "branch": "keep-current/2026-12-16",
+     "bumps": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:setup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "setup",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:setup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {
+     "fixes": [
+      {
+       "at": "1.21.1",
+       "cascade": "python3 tools/fork-branches.py cascade --repo <checkout> neoforge-1.21.1..26.3",
+       "how": "on the head neoforge-1.21.1; the head cascade carries it",
+       "id": "ECA-049"
+      }
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:backlog",
+    "kind": "agent",
+    "lock": false,
+    "phase": "backlog",
+    "result": {},
+    "status": "pending",
+    "step": "backlog",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:backlog"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.1:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "neoforge-1.21.1",
+     "head_cascade": true
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:nochange",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "nochange",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:nochange"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:freeze"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.3:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.3:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.4/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.3",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:mergeup",
+     "EpicCoreAPI@1.21.3:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:freeze",
+     "EpicCoreAPI@1.21.3:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.3"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@1.21.4:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4",
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.4:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.4:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.5/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.4",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:mergeup",
+     "EpicCoreAPI@1.21.4:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:freeze",
+     "EpicCoreAPI@1.21.4:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.4"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@1.21.5:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5",
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.5:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.5:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.8/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.5",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:mergeup",
+     "EpicCoreAPI@1.21.5:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:freeze",
+     "EpicCoreAPI@1.21.5:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.5"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@1.21.8:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8",
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.8:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.8:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.10/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.8",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:mergeup",
+     "EpicCoreAPI@1.21.8:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:freeze",
+     "EpicCoreAPI@1.21.8:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.8"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@1.21.10:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10",
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.10:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.10:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.11/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.10",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:mergeup",
+     "EpicCoreAPI@1.21.10:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:freeze",
+     "EpicCoreAPI@1.21.10:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.10"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@1.21.11:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11",
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.11:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@1.21.11:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.1.2/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.11",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:mergeup",
+     "EpicCoreAPI@1.21.11:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:freeze",
+     "EpicCoreAPI@1.21.11:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.11"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@26.1.2:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2",
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.1.2:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.1.2:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.2/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "26.1.2",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:mergeup",
+     "EpicCoreAPI@26.1.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:freeze",
+     "EpicCoreAPI@26.1.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-26.1.2"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.2"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@26.2:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2",
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.2:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.2:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.3/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:sync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "26.2",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:mergeup",
+     "EpicCoreAPI@26.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:review"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:fix"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:recheck"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:gates"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {
+     "libraries": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:freeze",
+     "EpicCoreAPI@26.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3",
+     "jivinstev/EpicCoreAPI!git"
+    ],
+    "extra": {
+     "from": "neoforge-26.2"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:resync"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:pr"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.3"
+   },
+   {
+    "arg": "jivinstev/TheLastSword",
+    "deps": [
+     "EpicCoreAPI@26.3:ci"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3",
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {
+     "dependent": "jivinstev/TheLastSword"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:depgate:jivinstev/TheLastSword",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "depgate",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:depgate:jivinstev/TheLastSword"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "EpicCoreAPI@26.3:merge"
+    ],
+    "dirs": [
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@26.3:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [],
+    "dirs": [
+     "jivinstev/EpicCoreAPI"
+    ],
+    "extra": {},
+    "final": true,
+    "fixes": 0,
+    "fork": "jivinstev/EpicCoreAPI",
+    "id": "EpicCoreAPI@1.21.1:ledger",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ledger",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:lowest"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:ci-check",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci-check",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:ci-check"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {
+     "branch": "keep-current/2026-12-16",
+     "bumps": []
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:setup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "setup",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:setup",
+     "EpicCoreAPI@1.21.1:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:repin-head",
+    "kind": "agent",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin-head",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:repin-head"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.1:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.4/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "neoforge-1.21.1",
+     "head_cascade": true
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:mergeup",
+     "EpicCoreAPI@1.21.4:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:repin"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:freeze"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@1.21.4:gates",
+     "TheLastSword@1.21.4:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.4",
+     "jivinstev/EpicCoreAPI#1.21.4"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.4:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "1.21.4"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.4:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.5/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.4",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:mergeup",
+     "EpicCoreAPI@1.21.5:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:repin",
+     "TheLastSword@1.21.4:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:freeze",
+     "TheLastSword@1.21.4:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.4"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@1.21.5:gates",
+     "TheLastSword@1.21.5:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.5",
+     "jivinstev/EpicCoreAPI#1.21.5"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.5:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "1.21.5"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.5:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.8/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.5",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:mergeup",
+     "EpicCoreAPI@1.21.8:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:repin",
+     "TheLastSword@1.21.5:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:freeze",
+     "TheLastSword@1.21.5:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.5"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@1.21.8:gates",
+     "TheLastSword@1.21.8:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.8",
+     "jivinstev/EpicCoreAPI#1.21.8"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.8:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "1.21.8"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.8:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.10/shared-renames.tsv"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.8",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:mergeup",
+     "EpicCoreAPI@1.21.10:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:repin",
+     "TheLastSword@1.21.8:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:freeze",
+     "TheLastSword@1.21.8:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.8"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@1.21.10:gates",
+     "TheLastSword@1.21.10:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.10",
+     "jivinstev/EpicCoreAPI#1.21.10"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.10:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "1.21.10"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.10:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/1.21.11/shared-helpers.txt",
+      ".port/1.21.11/shared-renames.tsv",
+      "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.10",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:mergeup",
+     "EpicCoreAPI@1.21.11:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:repin",
+     "TheLastSword@1.21.10:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:freeze",
+     "TheLastSword@1.21.10:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.10"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@1.21.11:gates",
+     "TheLastSword@1.21.11:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#1.21.11",
+     "jivinstev/EpicCoreAPI#1.21.11"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.11:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "1.21.11"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@1.21.11:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.1.2/shared-helpers.txt",
+      ".port/26.1.2/shared-renames.tsv",
+      "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "1.21.11",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:mergeup",
+     "EpicCoreAPI@26.1.2:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:repin",
+     "TheLastSword@1.21.11:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:freeze",
+     "TheLastSword@1.21.11:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-1.21.11"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@26.1.2:gates",
+     "TheLastSword@26.1.2:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.1.2",
+     "jivinstev/EpicCoreAPI#26.1.2"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.1.2:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "26.1.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.1.2:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.2/shared-helpers.txt",
+      ".port/26.2/shared-renames.tsv",
+      "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "26.1.2",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:mergeup",
+     "EpicCoreAPI@26.2:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:repin",
+     "TheLastSword@26.1.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:freeze",
+     "TheLastSword@26.1.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-26.1.2"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.2"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@26.2:gates",
+     "TheLastSword@26.2:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.2",
+     "jivinstev/EpicCoreAPI#26.2"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.2:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "26.2"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.2:mergeup"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "changes": [
+      ".port/26.3/shared-helpers.txt",
+      ".port/26.3/shared-renames.tsv",
+      "src/main/java/net/the_last_sword/mv/LegacyGl.java"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:sync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "sync",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:sync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "decisions_file": false,
+     "from": "26.2",
+     "head_cascade": false
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:mergeup",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "mergeup",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:mergeup",
+     "EpicCoreAPI@26.3:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "bumps": [],
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:repin",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "repin",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:repin"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {
+     "fixes": [
+      {
+       "at": "26.3",
+       "cascade": null,
+       "how": "on neoforge-26.3, the newest version: nothing to cascade",
+       "id": "TLS-062"
+      }
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:backlog",
+    "kind": "agent",
+    "lock": false,
+    "phase": "backlog",
+    "result": {},
+    "status": "pending",
+    "step": "backlog",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:backlog",
+     "TheLastSword@26.2:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:reviewref",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "reviewref",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:reviewref"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "review",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:review"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:fix",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "fix",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:fix"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:recheck",
+    "kind": "agent",
+    "lock": false,
+    "phase": "review",
+    "result": {},
+    "status": "pending",
+    "step": "recheck",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:recheck"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:gates",
+    "kind": "tool",
+    "lock": true,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "gates",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:gates"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {
+     "libraries": [
+      "jivinstev/EpicCoreAPI"
+     ]
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:freeze",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "freeze",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:freeze",
+     "TheLastSword@26.2:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3",
+     "jivinstev/TheLastSword!git"
+    ],
+    "extra": {
+     "from": "neoforge-26.2"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:resync",
+    "kind": "tool",
+    "lock": false,
+    "phase": "upstream",
+    "result": {},
+    "status": "pending",
+    "step": "resync",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:resync"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:pr",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "pr",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:pr"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:ci",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ci",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:ci"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:merge",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "merge",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [
+     "TheLastSword@26.3:merge"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3"
+    ],
+    "extra": {},
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:release",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "release",
+    "version": "26.3"
+   },
+   {
+    "arg": "EpicCoreAPI",
+    "deps": [
+     "TheLastSword@26.3:gates",
+     "TheLastSword@26.3:release"
+    ],
+    "dirs": [
+     "jivinstev/TheLastSword#26.3",
+     "jivinstev/EpicCoreAPI#26.3"
+    ],
+    "extra": {
+     "library": "jivinstev/EpicCoreAPI"
+    },
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@26.3:librecord:EpicCoreAPI",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "librecord",
+    "version": "26.3"
+   },
+   {
+    "arg": "",
+    "deps": [],
+    "dirs": [
+     "jivinstev/TheLastSword"
+    ],
+    "extra": {},
+    "final": true,
+    "fixes": 0,
+    "fork": "jivinstev/TheLastSword",
+    "id": "TheLastSword@1.21.1:ledger",
+    "kind": "tool",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "ledger",
+    "version": "1.21.1"
+   },
+   {
+    "arg": "",
+    "deps": [],
+    "dirs": [],
+    "extra": {},
+    "fixes": 0,
+    "fork": "",
+    "id": "round:review",
+    "kind": "agent",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "review": true,
+    "status": "pending",
+    "step": "promote-review",
+    "version": ""
+   },
+   {
+    "arg": "",
+    "close": true,
+    "deps": [],
+    "dirs": [],
+    "extra": {},
+    "fixes": 0,
+    "fork": "",
+    "id": "round:close",
+    "kind": "agent",
+    "lock": false,
+    "phase": "overhead",
+    "result": {},
+    "status": "pending",
+    "step": "close",
+    "version": ""
+   }
+  ],
+  "kit": 112,
+  "plan": {
+   "issue": 148,
+   "owner": "jivinstev",
+   "repo": "jivinstev/EpicCoreAPI"
+  },
+  "round_dir": "$ROUND_DIR",
+  "round_start": "2026-12-16T16:28:48Z",
+  "schema": 1
+ },
+ "updated_at": "2026-12-16T16:31:33Z"
+}
