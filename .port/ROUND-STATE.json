@@ -1214,15 +1214,27 @@
     "dirs": [
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
+    "dispatched": "2026-12-16T17:19:14Z",
     "extra": {},
+    "finished": "2026-12-16T17:21:17Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:review",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "review",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "blocking": [],
+     "commits": [
+      "adfa1a41"
+     ],
+     "fixed": [],
+     "not_ok": 0,
+     "summary": "$ROUND_DIR/round/summaries/EpicCoreAPI@1.21.3_review.md"
+    },
+    "started": "2026-12-16T17:19:15Z",
+    "status": "ok",
     "step": "review",
     "version": "1.21.3"
    },
@@ -1235,14 +1247,16 @@
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:21:17Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:fix",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "fix",
     "version": "1.21.3"
    },
@@ -1255,14 +1269,16 @@
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:21:17Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:recheck",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "recheck",
     "version": "1.21.3"
    },
@@ -1435,12 +1451,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:mergeup",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 2316,
+    "pstart": "32810",
+    "result": {
+     "pre_merge": "b01ddf012c0911e430e02a43042164a224a15c4c"
+    },
+    "started": "2026-12-16T17:19:15Z",
+    "status": "running",
     "step": "mergeup",
     "version": "1.21.4"
    },
@@ -6785,5 +6807,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:19:14Z"
+ "updated_at": "2026-12-16T17:21:17Z"
 }
