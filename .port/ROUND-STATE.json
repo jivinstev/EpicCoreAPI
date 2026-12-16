@@ -4686,18 +4686,33 @@
     ],
     "extra": {},
     "final": true,
+    "finished": "2026-12-16T22:42:53Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.1:ledger",
     "kind": "tool",
     "lock": false,
+    "note": "2 status update(s), pushed; 3 fix(es) for the default branch (the close lists them); new in the ledger: ECA-050, ECA-051",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "added": [
+      "ECA-050",
+      "ECA-051"
+     ],
+     "ledger_commits": [
+      "6e4021b7c3fcfff0c0d346e60670e567a1b26961"
+     ],
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.1_ledger.log",
+     "refused": [],
+     "unmerged": [],
+     "upstream": [
+      "- 3b9633d058 EcaBossBarRenderer: fill UV1 in drawRenderType's quad (entity-format types threw) (ECA-049) (1.21.1): version-specific (a file it touches differs on master), kept at its version",
+      "- 7864ecd43f 26.3: EntityUtil.hurt clears LivingEntity.damageCooldownTime (V123 hurt cooldown), not the new temporary invulnerability (26.3): version-specific (a file it touches differs on master), kept at its version",
+      "- 9d0ef7fe1b Re-check 26.3 at 7864ecd4: EntityUtil row ok (fix 7864ecd4 clears LivingEntity.damageCooldownTime); 2 not-ok (ECA-015) (26.3): version-specific (a file it touches differs on master), kept at its version"
+     ]
+    },
     "started": "2026-12-16T22:38:47Z",
-    "status": "running",
+    "status": "ok",
     "step": "ledger",
     "version": "1.21.1"
    },
@@ -8106,6 +8121,7 @@
     "dirs": [
      "jivinstev/TheLastSword#26.3"
     ],
+    "dispatched": "2026-12-16T22:39:34Z",
     "extra": {
      "fixes": [
       {
@@ -8118,12 +8134,15 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.3:backlog",
     "kind": "agent",
     "lock": false,
     "phase": "backlog",
+    "pstart": "2123041",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T22:39:34Z",
+    "status": "running",
     "step": "backlog",
     "version": "26.3"
    },
@@ -8444,5 +8463,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:39:32Z"
+ "updated_at": "2026-12-16T22:42:53Z"
 }
