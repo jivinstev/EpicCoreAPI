@@ -4455,11 +4455,14 @@
     "finished": "2026-12-16T21:58:43Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.3:gates",
     "kind": "tool",
     "lock": true,
     "note": "runs again: code committed after the gated commit dafe05d51420 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {
      "ci_record": true,
      "gated_at": 1797456906.2511,
@@ -4469,8 +4472,8 @@
      "regated_for": "10d586823cb667b3ba2dbc31428c7efc99721b36",
      "regated_from": "dafe05d51420c578da2b0cc4bd959129eeffcd3c"
     },
-    "started": "2026-12-16T21:35:05Z",
-    "status": "pending",
+    "started": "2026-12-16T22:08:18Z",
+    "status": "running",
     "step": "gates",
     "version": "26.3"
    },
@@ -6994,22 +6997,20 @@
     ],
     "dispatched": "2026-12-16T22:01:23Z",
     "extra": {},
-    "finished": "2026-12-16T22:01:21Z",
+    "finished": "2026-12-16T22:09:33Z",
     "fixes": 1,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.11:ci",
     "kind": "tool",
     "lock": false,
-    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
+    "note": "PR #155 CI green (Port CI run 49913983586)",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
-     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_ci.log"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_ci.log",
+     "run_id": 49913983586
     },
     "started": "2026-12-16T22:03:27Z",
-    "status": "running",
+    "status": "ok",
     "step": "ci",
     "version": "1.21.11"
    },
@@ -8247,5 +8248,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:08:16Z"
+ "updated_at": "2026-12-16T22:09:33Z"
 }
