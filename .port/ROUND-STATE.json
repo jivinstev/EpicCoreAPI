@@ -3215,17 +3215,19 @@
     "id": "EpicCoreAPI@1.21.11:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 3d8f58c3e645",
+    "note": "runs again: code committed after the gated commit 47701d9477c3 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797449189.1758864,
      "gated_head": "47701d9477c3c7bef4353aa2fcf5ac56ddd253b4",
      "head_after": "3d8f58c3e64569b44aeb615719f13b457398a291",
-     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.11_gates.log"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.11_gates.log",
+     "regated_for": "ad80bb7b437d84cbc75115c49ba58ea1b4e0c5d9",
+     "regated_from": "47701d9477c3c7bef4353aa2fcf5ac56ddd253b4"
     },
     "started": "2026-12-16T19:26:29Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.11"
    },
@@ -3296,13 +3298,19 @@
      "jivinstev/EpicCoreAPI#1.21.11"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:47:38Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.11:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit 47701d9477c3 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.11_pr.log"
+    },
+    "started": "2026-12-16T20:47:37Z",
     "status": "pending",
     "step": "pr",
     "version": "1.21.11"
@@ -3344,6 +3352,7 @@
     "id": "EpicCoreAPI@1.21.11:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
+    "note": "runs again: code committed after the gated commit 47701d9477c3 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {},
     "status": "pending",
@@ -7726,5 +7735,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:47:35Z"
+ "updated_at": "2026-12-16T20:47:38Z"
 }
