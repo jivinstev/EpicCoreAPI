@@ -3015,24 +3015,25 @@
      "jivinstev/EpicCoreAPI#1.21.10"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:49:59Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.10:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release eca-1.1.9-fix-fix-mc1.21.10-r4",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
      "after_merge": [],
      "dispatched_at": "2026-12-16T20:43:50Z",
      "dispatching_at": "2026-12-16T20:43:50Z",
      "from_run": 49897261676,
-     "released_sha": "fa9c3992c78cc3a6e1271b58ebf2e7f2ba29711c"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_release.log",
+     "released_sha": "fa9c3992c78cc3a6e1271b58ebf2e7f2ba29711c",
+     "tag": "eca-1.1.9-fix-fix-mc1.21.10-r4"
     },
     "started": "2026-12-16T20:43:48Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "1.21.10"
    },
@@ -3212,11 +3213,14 @@
     "finished": "2026-12-16T19:33:28Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.11:gates",
     "kind": "tool",
     "lock": true,
     "note": "runs again: code committed after the gated commit 47701d9477c3 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {
      "ci_record": true,
      "gated_at": 1797449189.1758864,
@@ -3226,8 +3230,8 @@
      "regated_for": "ad80bb7b437d84cbc75115c49ba58ea1b4e0c5d9",
      "regated_from": "47701d9477c3c7bef4353aa2fcf5ac56ddd253b4"
     },
-    "started": "2026-12-16T19:26:29Z",
-    "status": "pending",
+    "started": "2026-12-16T20:47:40Z",
+    "status": "running",
     "step": "gates",
     "version": "1.21.11"
    },
@@ -7735,5 +7739,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:47:38Z"
+ "updated_at": "2026-12-16T20:49:59Z"
 }
