@@ -1796,14 +1796,21 @@
      "jivinstev/EpicCoreAPI#1.21.4"
     ],
     "extra": {},
+    "finished": "2026-12-16T18:03:28Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.4:merge",
     "kind": "tool",
     "lock": false,
+    "note": "#151 merged (d9626aa0d6b4)",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.4_merge.log",
+     "merge_sha": "d9626aa0d6b4963d8cb584f1578771bb6dadbf0c",
+     "merged_at": "2026-12-16T18:03:28Z"
+    },
+    "started": "2026-12-16T18:03:23Z",
+    "status": "ok",
     "step": "merge",
     "version": "1.21.4"
    },
@@ -4285,12 +4292,20 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.1:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 2316,
+    "pstart": "32810",
+    "result": {
+     "after_merge": [],
+     "dispatching_at": "2026-12-16T18:03:26Z",
+     "released_sha": "6998eb69c9d5d06716f996d7bdffe1b622f61d33"
+    },
+    "started": "2026-12-16T18:03:23Z",
+    "status": "running",
     "step": "release",
     "version": "1.21.1"
    },
@@ -7010,5 +7025,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:03:23Z"
+ "updated_at": "2026-12-16T18:03:28Z"
 }
