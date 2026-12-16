@@ -4336,14 +4336,20 @@
       ".port/1.21.4/shared-renames.tsv"
      ]
     },
+    "finished": "2026-12-16T18:04:46Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.4:sync",
     "kind": "tool",
     "lock": false,
+    "note": "sync-shared committed c5793f70cf80 on neoforge-1.21.4",
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "commit": "c5793f70cf804949f3917028fea267f1410a7df4",
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.4_sync.log"
+    },
+    "started": "2026-12-16T18:04:37Z",
+    "status": "ok",
     "step": "sync",
     "version": "1.21.4"
    },
@@ -7038,5 +7044,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:04:34Z"
+ "updated_at": "2026-12-16T18:04:46Z"
 }
