@@ -4096,23 +4096,23 @@
      "jivinstev/EpicCoreAPI#26.2"
     ],
     "extra": {},
-    "finished": "2026-12-16T21:45:30Z",
+    "finished": "2026-12-16T21:52:09Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@26.2:pr",
     "kind": "tool",
     "lock": false,
-    "note": "code committed after the gated commit d443c178b4a7 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
+    "note": "#157 (keep-current/2026-12-16-26.2 -> neoforge-26.2)",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "resets": 1,
     "result": {
-     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_pr.log"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_pr.log",
+     "pr": 157,
+     "sha": "05dd1b4dd9e5e21f302e87d66139c0884c196624",
+     "work": "keep-current/2026-12-16-26.2"
     },
     "started": "2026-12-16T21:52:04Z",
-    "status": "running",
+    "status": "ok",
     "step": "pr",
     "version": "26.2"
    },
@@ -6910,17 +6910,20 @@
     "finished": "2026-12-16T21:45:34Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.11:pr",
     "kind": "tool",
     "lock": false,
     "note": "code committed after the gated commit 008192c861f1 (.port/1.21.10/branch.properties, .port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "resets": 1,
     "result": {
      "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_pr.log"
     },
-    "started": "2026-12-16T21:45:34Z",
-    "status": "pending",
+    "started": "2026-12-16T21:52:09Z",
+    "status": "running",
     "step": "pr",
     "version": "1.21.11"
    },
@@ -7090,12 +7093,16 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.1.2:repin",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T21:52:09Z",
+    "status": "running",
     "step": "repin",
     "version": "26.1.2"
    },
@@ -8134,5 +8141,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:52:05Z"
+ "updated_at": "2026-12-16T21:52:09Z"
 }
