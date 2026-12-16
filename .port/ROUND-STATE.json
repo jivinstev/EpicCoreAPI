@@ -1825,12 +1825,22 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 2316,
+    "pstart": "32810",
+    "result": {
+     "after_merge": [],
+     "dispatched_at": "2026-12-16T18:03:32Z",
+     "dispatching_at": "2026-12-16T18:03:32Z",
+     "from_run": 49862139223,
+     "released_sha": "d9626aa0d6b4963d8cb584f1578771bb6dadbf0c"
+    },
+    "started": "2026-12-16T18:03:30Z",
+    "status": "running",
     "step": "release",
     "version": "1.21.4"
    },
@@ -4290,22 +4300,25 @@
      "jivinstev/TheLastSword"
     ],
     "extra": {},
+    "finished": "2026-12-16T18:04:34Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.1:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release the_last_sword-1.1.2-fix-fix-mc1.21.1-r8",
     "phase": "overhead",
-    "pid": 2316,
-    "pstart": "32810",
     "result": {
      "after_merge": [],
+     "dispatched_at": "2026-12-16T18:03:26Z",
      "dispatching_at": "2026-12-16T18:03:26Z",
-     "released_sha": "6998eb69c9d5d06716f996d7bdffe1b622f61d33"
+     "from_run": 49861113090,
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.1_release.log",
+     "released_sha": "6998eb69c9d5d06716f996d7bdffe1b622f61d33",
+     "tag": "the_last_sword-1.1.2-fix-fix-mc1.21.1-r8"
     },
     "started": "2026-12-16T18:03:23Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "1.21.1"
    },
@@ -7025,5 +7038,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:03:28Z"
+ "updated_at": "2026-12-16T18:04:34Z"
 }
