@@ -8369,20 +8369,23 @@
      "jivinstev/TheLastSword#26.3"
     ],
     "extra": {},
-    "finished": "2026-12-16T22:53:53Z",
+    "finished": "2026-12-16T22:54:02Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.3:pr",
     "kind": "tool",
     "lock": false,
-    "note": "code committed after the gated commit 0c02f39abfbe (.port/1.21.10/branch.properties, .port/1.21.11/branch.properties, .port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
+    "note": "#158 (keep-current/2026-12-16-26.3 -> neoforge-26.3)",
     "phase": "overhead",
     "resets": 1,
     "result": {
-     "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_pr.log"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_pr.log",
+     "pr": 158,
+     "sha": "c57c773b54d7a2ba8db0a27f16b2ad7779617b40",
+     "work": "keep-current/2026-12-16-26.3"
     },
-    "started": "2026-12-16T22:53:52Z",
-    "status": "pending",
+    "started": "2026-12-16T22:53:57Z",
+    "status": "ok",
     "step": "pr",
     "version": "26.3"
    },
@@ -8534,5 +8537,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:53:55Z"
+ "updated_at": "2026-12-16T22:54:02Z"
 }
