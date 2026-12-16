@@ -7439,12 +7439,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.1.2:ci",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 17728,
+    "pstart": "2123041",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T22:20:19Z",
+    "status": "running",
     "step": "ci",
     "version": "26.1.2"
    },
@@ -7592,18 +7596,23 @@
       "jivinstev/EpicCoreAPI"
      ]
     },
+    "finished": "2026-12-16T22:20:45Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.2:repin",
     "kind": "tool",
     "lock": false,
+    "note": "re-pinned jivinstev/EpicCoreAPI@eca-1.1.9-fix-fix-mc26.2-r4, 911f8bcc6b53",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_repin.log",
+     "pins": [
+      "jivinstev/EpicCoreAPI@eca-1.1.9-fix-fix-mc26.2-r4"
+     ],
+     "superseded_bumps": []
+    },
     "started": "2026-12-16T22:20:01Z",
-    "status": "running",
+    "status": "ok",
     "step": "repin",
     "version": "26.2"
    },
@@ -8298,5 +8307,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:20:17Z"
+ "updated_at": "2026-12-16T22:20:45Z"
 }
