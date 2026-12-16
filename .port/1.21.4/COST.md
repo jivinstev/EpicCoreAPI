@@ -165,3 +165,13 @@ Models: Opus for the main work, Sonnet subagents for the GUI and texture overlay
 - size: 478 Java files, 49 mixin classes; target Minecraft 1.21.4
 - attribution: each request is charged to one target at most, by the paths and target its own tool calls name (a request naming none keeps the label of the one before it in the same transcript; a subagent or loop worker starts from its prompt). Not in the total above: this checkout's shared/orchestration requests 2 (≈ $0.05), other targets' 0, outside this checkout 21. Records of concurrent targets add up.
 - window: requests from 2026-11-18T00:21:13.835Z to 2026-11-18T00:28:51.453Z (requests before it are not in this record)
+
+## fork-port.py run since 2026-12-16T17:19:17+00:00
+
+## Cost (recorded by tools/port-cost.py -- do not edit by hand)
+- **≈ $0.70** (estimated from tokens at list prices as of 2026-09-25) over 1 session(s): 0.06 h active, 0.06 h wall (2026-12-16T17:27Z to 2026-12-16T17:31Z)
+- price tier: top (26 req); effort: medium 26
+- tokens: output 10,468 (thinking 3,185), input 52, cache read 1,458,145, cache write 39,937 (5m 39,937 / 1h 0)
+- size: 478 Java files, 49 mixin classes; target Minecraft 1.21.4
+- attribution: each request is charged to one target at most, by the paths and target its own tool calls name (a request naming none keeps the label of the one before it in the same transcript; a subagent or loop worker starts from its prompt). Not in the total above: this checkout's shared/orchestration requests 0 (unpriced), other targets' 2, outside this checkout 174. Records of concurrent targets add up.
+- window: requests from 2026-11-18T00:28:51.454Z to 2026-12-16T17:31:16.945Z (requests before it are not in this record)
