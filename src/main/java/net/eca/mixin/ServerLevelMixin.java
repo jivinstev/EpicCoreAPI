@@ -117,7 +117,7 @@ public class ServerLevelMixin {
         // 但 InvulnerableEntityManager 仍持有 UUID，需要同步无敌状态到新实例的 EntityData
         if (eca$oldDuplicate == null) {
             if (InvulnerableEntityManager.isInvulnerable(newPlayer)) {
-                EcaAPI.setInvulnerable(newPlayer, true);
+                EcaAPI.setPermanentlyInvulnerable(newPlayer, true);
             }
             eca$duplicateWasInvulnerable = false;
             return;
@@ -136,7 +136,7 @@ public class ServerLevelMixin {
 
         // 旧实例为无敌时，将无敌状态显式补回新玩家实例，避免 respawn 过程状态丢失
         if (eca$duplicateWasInvulnerable) {
-            EcaAPI.setInvulnerable(newPlayer, true);
+            EcaAPI.setPermanentlyInvulnerable(newPlayer, true);
             EntityUtil.revive(newPlayer);
             EntityUtil.unmarkDimensionChanging(newPlayer);
         }

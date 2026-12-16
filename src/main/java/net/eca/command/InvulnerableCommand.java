@@ -37,7 +37,7 @@ public class InvulnerableCommand {
             );
     }
 
-    private static int setInvulnerable(CommandContext<CommandSourceStack> context) {
+    private static int setPermanentlyInvulnerable(CommandContext<CommandSourceStack> context) {
         CommandSourceStack source = context.getSource();
 
         try {
@@ -53,7 +53,7 @@ public class InvulnerableCommand {
                 }
 
                 try {
-                    EcaAPI.setInvulnerable(entity, invulnerable);
+                    EcaAPI.setPermanentlyInvulnerable(entity, invulnerable);
                     successCount++;
                 } catch (Exception e) {
                     source.sendFailure(Component.literal(
