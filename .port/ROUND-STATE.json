@@ -7510,7 +7510,9 @@
     "pstart": "2123041",
     "result": {
      "after_merge": [],
+     "dispatched_at": "2026-12-16T22:29:35Z",
      "dispatching_at": "2026-12-16T22:29:35Z",
+     "from_run": 49919480603,
      "released_sha": "63aa294156b26b18c0c4939e25e926e1dab19c80"
     },
     "started": "2026-12-16T22:29:33Z",
@@ -7759,17 +7761,19 @@
     "id": "TheLastSword@26.2:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records fbaf980d02da",
+    "note": "runs again: code committed after the gated commit 99385f497704 (.port/1.21.10/branch.properties, .port/1.21.11/branch.properties, .port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797459812.4526124,
      "gated_head": "99385f497704a7eb14925aa3cca183c6577b1c95",
      "head_after": "fbaf980d02da9f97c0974aedad81f56f0f6eda39",
-     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_gates.log"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_gates.log",
+     "regated_for": "e9d6d69dbbae3ef7618aa4bc267d35612b45911c",
+     "regated_from": "99385f497704a7eb14925aa3cca183c6577b1c95"
     },
     "started": "2026-12-16T22:23:32Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "26.2"
    },
@@ -7842,13 +7846,19 @@
      "jivinstev/TheLastSword#26.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T22:29:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.2:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit 99385f497704 (.port/1.21.10/branch.properties, .port/1.21.11/branch.properties, .port/1.21.5/branch.properties, .port/1.21.8/branch.properties): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_pr.log"
+    },
+    "started": "2026-12-16T22:29:39Z",
     "status": "pending",
     "step": "pr",
     "version": "26.2"
@@ -8375,5 +8385,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:29:36Z"
+ "updated_at": "2026-12-16T22:29:39Z"
 }
