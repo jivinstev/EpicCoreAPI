@@ -6845,7 +6845,7 @@
     "id": "TheLastSword@1.21.11:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green (reused from 008192c861f1); Gate C is the PR's CI (the gate of record)",
+    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "ci_record": true,
@@ -6857,7 +6857,7 @@
      "regated_from": "008192c861f1ba20f7030c5373904b7dc520d26a"
     },
     "started": "2026-12-16T21:52:04Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "1.21.11"
    },
@@ -6880,13 +6880,13 @@
     "id": "TheLastSword@1.21.11:freeze",
     "kind": "tool",
     "lock": false,
-    "note": "freeze moved (unchanged); 6 reviewed change(s) recorded",
+    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_freeze.log"
     },
     "started": "2026-12-16T21:45:27Z",
-    "status": "ok",
+    "status": "pending",
     "step": "freeze",
     "version": "1.21.11"
    },
@@ -6936,7 +6936,7 @@
     "id": "TheLastSword@1.21.11:pr",
     "kind": "tool",
     "lock": false,
-    "note": "#155 (keep-current/2026-12-16-1.21.11 -> neoforge-1.21.11)",
+    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "resets": 1,
     "result": {
@@ -6946,7 +6946,7 @@
      "work": "keep-current/2026-12-16-1.21.11"
     },
     "started": "2026-12-16T21:52:09Z",
-    "status": "ok",
+    "status": "pending",
     "step": "pr",
     "version": "1.21.11"
    },
@@ -6958,20 +6958,21 @@
     "dirs": [
      "jivinstev/TheLastSword#1.21.11"
     ],
+    "dispatched": "2026-12-16T22:01:23Z",
     "extra": {},
     "finished": "2026-12-16T22:01:21Z",
-    "fixes": 0,
+    "fixes": 1,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.11:ci",
     "kind": "tool",
     "lock": false,
-    "note": "PR #155 CI: Port CI (NeoForge 21.11.45 (Minecraft 1.21.11)) pull_request failure https://github.com/jivinstev/TheLastSword/actions/runs/49913983586",
+    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_ci.log"
     },
-    "started": "2026-12-16T21:52:15Z",
-    "status": "failed",
+    "started": "2026-12-16T22:01:23Z",
+    "status": "pending",
     "step": "ci",
     "version": "1.21.11"
    },
@@ -8202,5 +8203,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:01:21Z"
+ "updated_at": "2026-12-16T22:02:03Z"
 }
