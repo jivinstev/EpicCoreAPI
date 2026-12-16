@@ -3814,12 +3814,22 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.1.2:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "after_merge": [],
+     "dispatched_at": "2026-12-16T21:37:57Z",
+     "dispatching_at": "2026-12-16T21:37:57Z",
+     "from_run": 49908315107,
+     "released_sha": "8e3ac4df053b9af45519df6ec99f949039a97884"
+    },
+    "started": "2026-12-16T21:37:55Z",
+    "status": "running",
     "step": "release",
     "version": "26.1.2"
    },
@@ -7691,19 +7701,18 @@
     },
     "finished": "2026-12-16T21:33:01Z",
     "fixes": 1,
-    "fixing": true,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.3:mergeup",
     "kind": "tool",
     "lock": false,
-    "note": "fork-branches.py exit 1: fork-branches: cascade: 26.3: .github/workflows/port-ci.yml: 26.3's own kept (regenerate it on neoforge-26.3 with tools/fork-branches.py ci if neoforge-26.2 changed it on purpose) | fork-branches: cascade STOPPED at 26.3: neoforge-26.2 does not merge into neoforge-26.3 by itself -- src/main/resources/META-INF/accesstransformer.cfg. Merge it by hand (git checkout neoforge-26.3 && git merge neoforge-26.2), resolve, commit, put the merged data in 26.3's forms (python3 tools/port-sync.py --repo <its checkout> --data-forms), then: python3 tools/fork-branches.py cascade --repo $FORK_DIR{jivinstev/TheLastSword} 26.3..26.3 (or plan the whole chain first: cascade --plan, then --apply) |  | | version | result | detail | | |---|---|---| | | 26.3 | STOPPED: conflict | src/main/resources/META-INF/accesstransformer.cfg |",
+    "note": "fixed by TheLastSword@26.3_mergeup+fix; runs again",
     "phase": "upstream",
     "result": {
      "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_mergeup.log",
      "pre_merge": "c3495783fde25067a8f46d79f7bac90a18602df8"
     },
     "started": "2026-12-16T21:33:03Z",
-    "status": "running",
+    "status": "pending",
     "step": "mergeup",
     "version": "26.3"
    },
@@ -8080,5 +8089,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:37:53Z"
+ "updated_at": "2026-12-16T21:40:35Z"
 }
