@@ -575,7 +575,7 @@
      "recorded": {}
     },
     "name": "TheLastSword",
-    "pins_installed": "97bb1597474f53b78e4795974d89dc2686cffc9165631a0da82ef007535e870a",
+    "pins_installed": "e13bcc1da142e67a515a9e8684d40eb1865de668aaaac2cbb406a117b19ad58a",
     "shared": {
      "1.21.10": {
       "adopt": [
@@ -1624,12 +1624,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:gates",
     "kind": "tool",
     "lock": true,
     "phase": "overhead",
+    "pid": 2316,
+    "pstart": "32810",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T17:34:39Z",
+    "status": "running",
     "step": "gates",
     "version": "1.21.4"
    },
@@ -4042,15 +4046,25 @@
     "dirs": [
      "jivinstev/TheLastSword"
     ],
+    "dispatched": "2026-12-16T17:34:39Z",
     "extra": {},
+    "finished": "2026-12-16T17:35:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.1:review",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "review",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "blocking": [],
+     "commits": [],
+     "fixed": [],
+     "not_ok": 0,
+     "summary": "$ROUND_DIR/round/summaries/TheLastSword@1.21.1_review.md"
+    },
+    "started": "2026-12-16T17:34:39Z",
+    "status": "ok",
     "step": "review",
     "version": "1.21.1"
    },
@@ -4063,14 +4077,16 @@
      "jivinstev/TheLastSword"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:35:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.1:fix",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "fix",
     "version": "1.21.1"
    },
@@ -4083,14 +4099,16 @@
      "jivinstev/TheLastSword"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:35:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.1:recheck",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "recheck",
     "version": "1.21.1"
    },
@@ -6890,5 +6908,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:34:37Z"
+ "updated_at": "2026-12-16T17:35:39Z"
 }
