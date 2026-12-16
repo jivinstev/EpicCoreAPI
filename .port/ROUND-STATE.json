@@ -7086,18 +7086,19 @@
     "extra": {
      "library": "jivinstev/EpicCoreAPI"
     },
+    "finished": "2026-12-16T22:20:09Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.11:librecord:EpicCoreAPI",
     "kind": "tool",
     "lock": false,
+    "note": "library record c6814766fa12",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_librecord_EpicCoreAPI.log"
+    },
     "started": "2026-12-16T22:20:01Z",
-    "status": "running",
+    "status": "ok",
     "step": "librecord",
     "version": "1.21.11"
    },
@@ -8290,5 +8291,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:20:08Z"
+ "updated_at": "2026-12-16T22:20:09Z"
 }
