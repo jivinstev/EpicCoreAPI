@@ -4210,24 +4210,25 @@
      "jivinstev/EpicCoreAPI#26.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T22:11:52Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@26.2:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release eca-1.1.9-fix-fix-mc26.2-r4",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
      "after_merge": [],
      "dispatched_at": "2026-12-16T22:07:45Z",
      "dispatching_at": "2026-12-16T22:07:45Z",
      "from_run": 49913968087,
-     "released_sha": "a77190f966d181840133c1f416f263cddc7fa5c7"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_release.log",
+     "released_sha": "a77190f966d181840133c1f416f263cddc7fa5c7",
+     "tag": "eca-1.1.9-fix-fix-mc26.2-r4"
     },
     "started": "2026-12-16T22:07:41Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "26.2"
    },
@@ -7052,12 +7053,22 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.11:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "after_merge": [],
+     "dispatched_at": "2026-12-16T22:09:44Z",
+     "dispatching_at": "2026-12-16T22:09:44Z",
+     "from_run": 49913983586,
+     "released_sha": "ab210e013890d8929274575f7df697f192d046a0"
+    },
+    "started": "2026-12-16T22:09:41Z",
+    "status": "running",
     "step": "release",
     "version": "1.21.11"
    },
@@ -7360,12 +7371,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.1.2:resync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "pre_merge": "6b0c3960b515debb0221036339c1334cd425c389"
+    },
+    "started": "2026-12-16T22:09:41Z",
+    "status": "running",
     "step": "resync",
     "version": "26.1.2"
    },
@@ -8255,5 +8272,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:09:39Z"
+ "updated_at": "2026-12-16T22:11:52Z"
 }
