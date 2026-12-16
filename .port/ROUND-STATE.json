@@ -3917,14 +3917,19 @@
     "extra": {
      "libraries": []
     },
+    "finished": "2026-12-16T20:40:22Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@26.2:freeze",
     "kind": "tool",
     "lock": false,
+    "note": "freeze moved (unchanged); 2 reviewed change(s) recorded",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_freeze.log"
+    },
+    "started": "2026-12-16T20:40:21Z",
+    "status": "ok",
     "step": "freeze",
     "version": "26.2"
    },
@@ -5732,12 +5737,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.8:gates",
     "kind": "tool",
     "lock": true,
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T20:40:21Z",
+    "status": "running",
     "step": "gates",
     "version": "1.21.8"
    },
@@ -7668,5 +7677,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:40:19Z"
+ "updated_at": "2026-12-16T20:40:22Z"
 }
