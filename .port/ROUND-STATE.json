@@ -3328,18 +3328,20 @@
      "jivinstev/EpicCoreAPI#1.21.11"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:58:26Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.11:ci",
     "kind": "tool",
     "lock": false,
+    "note": "PR #155 CI green (Port CI run 49902276006)",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
-    "result": {},
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.11_ci.log",
+     "run_id": 49902276006
+    },
     "started": "2026-12-16T20:53:22Z",
-    "status": "running",
+    "status": "ok",
     "step": "ci",
     "version": "1.21.11"
    },
@@ -6189,12 +6191,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.10:gates",
     "kind": "tool",
     "lock": true,
     "phase": "overhead",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T20:57:00Z",
+    "status": "running",
     "step": "gates",
     "version": "1.21.10"
    },
@@ -7795,5 +7801,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:56:58Z"
+ "updated_at": "2026-12-16T20:58:26Z"
 }
