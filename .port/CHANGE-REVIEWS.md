@@ -23,3 +23,5 @@ commit_current). Written by the keep-current round driver; a union record.
 | `src/main/java/net/eca/mixin/GameRendererPostLevelMixin.java` | 943d0877bd3a16124c53f5ccd86d9222e0833664 | 938efdf728cc8c2297db6cd0e6be035bae9f2c7c | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-10-29 |
 | `src/main/java/net/eca/mixin/ItemRendererMixin.java` | 2c23b707a097deb08ccacd0a272dad00dbe3b1c0 | 5152b7d062b068ec2534bb6a68121e538d97bbf1 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-10-29 |
 | `.port/branch.gradle` | fc09a2c581e0f087da919d71fafffcfd108189a8 | 565e5b0b09d7ef8d188e0e89b9345b910dcfd8f4 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-10-30 |
+| `build.gradle` | 6356372ba1cd4c5e83a765441421b5e7d0d0e0b9 | 58fc837694af993ae839a0380a1a3d6071766f00 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-12-16 |
+| `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | 4f61eac3a90be614da7b6df7ee126ba7cf8c1a46 | de41e30db80b31ccf4d2178691cbf8c37788f265 | ok | jivinstev/EpicCoreAPI 1.21.3, round 2026-12-16 |
