@@ -4160,17 +4160,20 @@
     "finished": "2026-12-16T20:47:31Z",
     "fixes": 1,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.3:mergeup",
     "kind": "tool",
     "lock": false,
     "note": "fixed by EpicCoreAPI@26.3_mergeup+fix; runs again",
     "phase": "upstream",
+    "pid": 28866,
+    "pstart": "1452465",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.3_mergeup.log",
      "pre_merge": "5d26e93cb4bfd1e041fa037219227965f1c89bdf"
     },
-    "started": "2026-12-16T20:47:33Z",
-    "status": "pending",
+    "started": "2026-12-16T21:05:17Z",
+    "status": "running",
     "step": "mergeup",
     "version": "26.3"
    },
@@ -6247,14 +6250,19 @@
       "jivinstev/EpicCoreAPI"
      ]
     },
+    "finished": "2026-12-16T21:05:18Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.10:freeze",
     "kind": "tool",
     "lock": false,
+    "note": "freeze moved (unchanged); 4 reviewed change(s) recorded",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.10_freeze.log"
+    },
+    "started": "2026-12-16T21:05:17Z",
+    "status": "ok",
     "step": "freeze",
     "version": "1.21.10"
    },
@@ -7831,5 +7839,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:05:15Z"
+ "updated_at": "2026-12-16T21:05:18Z"
 }
