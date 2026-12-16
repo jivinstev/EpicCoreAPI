@@ -8512,12 +8512,16 @@
     "final": true,
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.1:ledger",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 17728,
+    "pstart": "2123041",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T23:10:43Z",
+    "status": "running",
     "step": "ledger",
     "version": "1.21.1"
    },
@@ -8527,18 +8531,23 @@
     "dirs": [],
     "dispatched": "2026-12-16T23:10:36Z",
     "extra": {},
+    "finished": "2026-12-16T23:11:23Z",
     "fixes": 0,
     "fork": "",
-    "host": "vm",
     "id": "round:review",
     "kind": "agent",
     "lock": false,
+    "note": "blocked: Needs the owner: promotion-notify.py cannot parse this round's tags, so the review could not be built and nothing was posted.",
     "phase": "overhead",
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "blocking": [],
+     "commits": [],
+     "fixed": [],
+     "summary": "$ROUND_DIR/round/summaries/round_review.md"
+    },
     "review": true,
     "started": "2026-12-16T23:10:36Z",
-    "status": "running",
+    "status": "blocked",
     "step": "promote-review",
     "version": ""
    },
@@ -8570,5 +8579,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T23:10:41Z"
+ "updated_at": "2026-12-16T23:11:23Z"
 }
