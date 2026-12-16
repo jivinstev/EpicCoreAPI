@@ -7501,12 +7501,20 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.1.2:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 17728,
+    "pstart": "2123041",
+    "result": {
+     "after_merge": [],
+     "dispatching_at": "2026-12-16T22:29:35Z",
+     "released_sha": "63aa294156b26b18c0c4939e25e926e1dab19c80"
+    },
+    "started": "2026-12-16T22:29:33Z",
+    "status": "running",
     "step": "release",
     "version": "26.1.2"
    },
@@ -7807,14 +7815,21 @@
     "extra": {
      "from": "neoforge-26.1.2"
     },
+    "finished": "2026-12-16T22:29:36Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@26.2:resync",
     "kind": "tool",
     "lock": false,
+    "note": "neoforge-26.1.2 brought up again: nothing shipped changed",
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_resync.log",
+     "moved": [],
+     "pre_merge": null
+    },
+    "started": "2026-12-16T22:29:33Z",
+    "status": "ok",
     "step": "resync",
     "version": "26.2"
    },
@@ -8360,5 +8375,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:29:31Z"
+ "updated_at": "2026-12-16T22:29:36Z"
 }
