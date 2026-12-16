@@ -1322,14 +1322,19 @@
     "extra": {
      "libraries": []
     },
+    "finished": "2026-12-16T17:27:48Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:freeze",
     "kind": "tool",
     "lock": false,
+    "note": "freeze moved (unchanged); 2 reviewed change(s) recorded",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.3_freeze.log"
+    },
+    "started": "2026-12-16T17:27:45Z",
+    "status": "ok",
     "step": "freeze",
     "version": "1.21.3"
    },
@@ -1509,15 +1514,19 @@
     "dirs": [
      "jivinstev/EpicCoreAPI#1.21.4"
     ],
+    "dispatched": "2026-12-16T17:27:45Z",
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.4:review",
     "kind": "agent",
     "lock": false,
     "phase": "review",
+    "pstart": "32810",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T17:27:45Z",
+    "status": "running",
     "step": "review",
     "version": "1.21.4"
    },
@@ -1746,12 +1755,16 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.5:sync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
+    "pid": 2316,
+    "pstart": "32810",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T17:27:45Z",
+    "status": "running",
     "step": "sync",
     "version": "1.21.5"
    },
@@ -6821,5 +6834,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:27:43Z"
+ "updated_at": "2026-12-16T17:27:48Z"
 }
