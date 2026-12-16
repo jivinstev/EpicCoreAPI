@@ -3698,20 +3698,23 @@
      "jivinstev/EpicCoreAPI#26.1.2"
     ],
     "extra": {},
-    "finished": "2026-12-16T21:17:17Z",
+    "finished": "2026-12-16T21:23:27Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@26.1.2:pr",
     "kind": "tool",
     "lock": false,
-    "note": "code committed after the gated commit a4c26687e2f2 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
+    "note": "#156 (keep-current/2026-12-16-26.1.2 -> neoforge-26.1.2)",
     "phase": "overhead",
     "resets": 1,
     "result": {
-     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.1.2_pr.log"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.1.2_pr.log",
+     "pr": 156,
+     "sha": "63af2805728696c53c9735f685492ec3bc43f700",
+     "work": "keep-current/2026-12-16-26.1.2"
     },
-    "started": "2026-12-16T21:17:17Z",
-    "status": "pending",
+    "started": "2026-12-16T21:23:22Z",
+    "status": "ok",
     "step": "pr",
     "version": "26.1.2"
    },
@@ -7964,5 +7967,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:23:20Z"
+ "updated_at": "2026-12-16T21:23:27Z"
 }
