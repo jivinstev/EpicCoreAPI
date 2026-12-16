@@ -64,5 +64,16 @@
   "library_commit": "0286a86d0abbd1bd355b8070cc022898be541fa1",
   "jar_sha256": "16ecc2b27ba58a130b0dfe450bb4ec40cb1ac89376f7cfcd104aea6ccc86e001",
   "recorded": "2026-11-18"
+ },
+ {
+  "dependent": "jivinstev/TheLastSword",
+  "dependent_commit": "d150b925b791bd1131837be2902cf125edda5a8c",
+  "gates_commit": "d150b925b791bd1131837be2902cf125edda5a8c",
+  "gate_c": "PASS",
+  "library": "net.eca:eca",
+  "library_tag": "eca-1.1.9-fix-fix-mc1.21.5-r3",
+  "library_commit": "a638ae9ea6afaeb1fab60c37020ffa73c2141f90",
+  "jar_sha256": "3985a89e5eccdc24bfccff99038251feaa0920e67e9b11ea679bf5b516b2143e",
+  "recorded": "2026-12-16"
  }
 ]
