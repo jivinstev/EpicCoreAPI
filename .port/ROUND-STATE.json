@@ -5933,14 +5933,21 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T21:03:02Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:merge",
     "kind": "tool",
     "lock": false,
+    "note": "#153 merged (fa17b7741937)",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_merge.log",
+     "merge_sha": "fa17b7741937e0c083274cf2b71d8e45342712f6",
+     "merged_at": "2026-12-16T21:03:02Z"
+    },
+    "started": "2026-12-16T21:02:58Z",
+    "status": "ok",
     "step": "merge",
     "version": "1.21.8"
    },
@@ -7809,5 +7816,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:02:56Z"
+ "updated_at": "2026-12-16T21:03:02Z"
 }
