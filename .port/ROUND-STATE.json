@@ -3359,13 +3359,20 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.11:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
     "note": "runs again: code committed after the gated commit 47701d9477c3 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "dispatched_at": "2026-12-16T20:58:29Z",
+     "dispatched_for": 49902276006
+    },
+    "started": "2026-12-16T20:58:28Z",
+    "status": "running",
     "step": "depgate",
     "version": "1.21.11"
    },
@@ -4152,19 +4159,18 @@
     },
     "finished": "2026-12-16T20:47:31Z",
     "fixes": 1,
-    "fixing": true,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@26.3:mergeup",
     "kind": "tool",
     "lock": false,
-    "note": "fork-branches.py exit 1: fork-branches: cascade STOPPED at 26.3: red after the merge -- start ONE fixer there (python3 tools/fork-port.py --repo $FORK_DIR{jivinstev/EpicCoreAPI}/build/fork-branches/26.3 --target 26.3 --from-stage measure, with a budget), commit, then cascade 26.3..26.3 |  | | version | result | detail | | |---|---|---| | | 26.3 | merged, RED (fork-port exit 10) | .port/26.3/RESIDUE.md | | fork-branches: nothing was pushed. In a keep-current round each version goes up as its own PR, lowest first, each only once the PR below it is merged and its push run green: git push origin neoforge-26.3:keep-current/<date>-26.3, then open its PR into neoforge-26.3; never git push origin neoforge-26.3",
+    "note": "fixed by EpicCoreAPI@26.3_mergeup+fix; runs again",
     "phase": "upstream",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.3_mergeup.log",
      "pre_merge": "5d26e93cb4bfd1e041fa037219227965f1c89bdf"
     },
     "started": "2026-12-16T20:47:33Z",
-    "status": "running",
+    "status": "pending",
     "step": "mergeup",
     "version": "26.3"
    },
@@ -7801,5 +7807,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:58:26Z"
+ "updated_at": "2026-12-16T21:01:28Z"
 }
