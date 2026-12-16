@@ -3609,10 +3609,10 @@
    "file": "net/eca/mixin/GameRendererPostLevelMixin.java",
    "kind": "injection",
    "key": "@Inject method=renderLevel @At(value=\"INVOKE\",target=\"Lnet/minecraft/client/renderer/LevelRenderer;renderLevel(Lnet/minecraft/client/DeltaTracker;ZLnet/minecraft/client/Camera;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/renderer/LightTexture;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)V\",shift=At.Shift.AFTER)",
-   "status": "unaccounted",
-   "detail": "the target's overlay has a different injection",
+   "status": "changed",
+   "detail": "the target's overlay has a different injection; an ok row of REVIEW.md names it",
    "now": "@Inject method=renderLevel @At(value=\"INVOKE\",target=\"Lnet/minecraft/client/renderer/LevelRenderer;renderLevel(Lcom/mojang/blaze3d/resource/GraphicsResourceAllocator;Lnet/minecraft/client/DeltaTracker;ZLnet/minecraft/client/Camera;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V\",shift=At.Shift.AFTER)",
-   "was": "changed"
+   "accounted": true
   },
   {
    "id": "main:net/eca/mixin/GenerationChunkHolderMixin.java#injection:@Inject method=scheduleChunkGenerationTask @At(value=\"HEAD\")",
@@ -11506,14 +11506,11 @@
    "accounted": true
   }
  ],
- "unaccounted": [
-  "main:net/eca/mixin/GameRendererPostLevelMixin.java#injection:@Inject method=renderLevel @At(value=\"INVOKE\",target=\"Lnet/minecraft/client/renderer/LevelRenderer;renderLevel(Lnet/minecraft/client/DeltaTracker;ZLnet/minecraft/client/Camera;Lnet/minecraft/client/renderer/GameRenderer;Lnet/minecraft/client/renderer/LightTexture;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)V\",shift=At.Shift.AFTER)"
- ],
+ "unaccounted": [],
  "counts": {
   "same": 1036,
   "moved": 198,
-  "changed": 17,
-  "unaccounted": 1
+  "changed": 18
  },
  "notes": [
   "the authors' src/ changed since INVENTORY.json was built: re-run tools/layer-inventory.py build"
