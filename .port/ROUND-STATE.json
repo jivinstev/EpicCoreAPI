@@ -1347,14 +1347,22 @@
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:27:55Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:pr",
     "kind": "tool",
     "lock": false,
+    "note": "#150 (keep-current/2026-12-16-1.21.3 -> neoforge-1.21.3)",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.3_pr.log",
+     "pr": 150,
+     "sha": "dbbefdd8517bf6a9b8fd143f71d9ca10eb059a39",
+     "work": "keep-current/2026-12-16-1.21.3"
+    },
+    "started": "2026-12-16T17:27:50Z",
+    "status": "ok",
     "step": "pr",
     "version": "1.21.3"
    },
@@ -6834,5 +6842,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:27:48Z"
+ "updated_at": "2026-12-16T17:27:55Z"
 }
