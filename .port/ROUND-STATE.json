@@ -4013,17 +4013,19 @@
     "id": "EpicCoreAPI@26.2:gates",
     "kind": "tool",
     "lock": true,
-    "note": "build and Gate A/B green; Gate C is the PR's CI (the gate of record), records 683f52d81485",
+    "note": "runs again: code committed after the gated commit d443c178b4a7 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {
      "ci_record": true,
      "gated_at": 1797453260.7621446,
      "gated_head": "d443c178b4a7c046cbc30a44d88bc886b694f560",
      "head_after": "683f52d814852edfa58d5ba5862a64dbadbc93fb",
-     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_gates.log"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_gates.log",
+     "regated_for": "05dd1b4dd9e5e21f302e87d66139c0884c196624",
+     "regated_from": "d443c178b4a7c046cbc30a44d88bc886b694f560"
     },
     "started": "2026-12-16T20:34:20Z",
-    "status": "ok",
+    "status": "pending",
     "step": "gates",
     "version": "26.2"
    },
@@ -4094,13 +4096,19 @@
      "jivinstev/EpicCoreAPI#26.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T21:45:30Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@26.2:pr",
     "kind": "tool",
     "lock": false,
+    "note": "code committed after the gated commit d443c178b4a7 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
-    "result": {},
+    "resets": 1,
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.2_pr.log"
+    },
+    "started": "2026-12-16T21:45:30Z",
     "status": "pending",
     "step": "pr",
     "version": "26.2"
@@ -4142,6 +4150,7 @@
     "id": "EpicCoreAPI@26.2:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
+    "note": "runs again: code committed after the gated commit d443c178b4a7 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
     "result": {},
     "status": "pending",
@@ -6868,12 +6877,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.11:resync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "pre_merge": "6916033903d8f0ed6c1b181b6b5e49ca04b3323d"
+    },
+    "started": "2026-12-16T21:45:30Z",
+    "status": "running",
     "step": "resync",
     "version": "1.21.11"
    },
