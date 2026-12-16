@@ -7972,24 +7972,25 @@
      "jivinstev/TheLastSword#26.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T22:48:14Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.2:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release the_last_sword-1.1.2-fix-fix-mc26.2-r9",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
     "result": {
      "after_merge": [],
      "dispatched_at": "2026-12-16T22:38:05Z",
      "dispatching_at": "2026-12-16T22:38:05Z",
      "from_run": 49921272648,
-     "released_sha": "4e2593971dec56d79d8a09fb68bb9a7a560b9f54"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.2_release.log",
+     "released_sha": "4e2593971dec56d79d8a09fb68bb9a7a560b9f54",
+     "tag": "the_last_sword-1.1.2-fix-fix-mc26.2-r9"
     },
     "started": "2026-12-16T22:38:03Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "26.2"
    },
@@ -8195,15 +8196,19 @@
     "dirs": [
      "jivinstev/TheLastSword#26.3"
     ],
+    "dispatched": "2026-12-16T22:45:27Z",
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.3:review",
     "kind": "agent",
     "lock": false,
     "phase": "review",
+    "pstart": "2123041",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T22:45:27Z",
+    "status": "running",
     "step": "review",
     "version": "26.3"
    },
@@ -8483,5 +8488,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:45:25Z"
+ "updated_at": "2026-12-16T22:48:14Z"
 }
