@@ -4600,22 +4600,23 @@
     "extra": {
      "dependent": "jivinstev/TheLastSword"
     },
+    "finished": "2026-12-16T22:33:29Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@26.3:depgate:jivinstev/TheLastSword",
     "kind": "tool",
     "lock": true,
-    "note": "runs again: code committed after the gated commit dafe05d51420 (.port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
+    "note": "jivinstev/TheLastSword 26.3: its CI green against jivinstev/EpicCoreAPI's candidate jar (PR run 49919452815)",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
     "result": {
+     "candidate_run": 49919452815,
      "dispatched_at": "2026-12-16T22:25:20Z",
-     "dispatched_for": 49919452815
+     "dispatched_for": 49919452815,
+     "evidence": "Port CI (NeoForge 26.3.0.117 (Minecraft 26.3)) workflow_dispatch success https://github.com/jivinstev/TheLastSword/actions/runs/49920450342",
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.3_depgate_jivinstev_TheLastSword.log"
     },
     "started": "2026-12-16T22:25:18Z",
-    "status": "running",
+    "status": "ok",
     "step": "depgate",
     "version": "26.3"
    },
@@ -7877,12 +7878,16 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@26.2:ci",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
+    "pid": 17728,
+    "pstart": "2123041",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T22:29:50Z",
+    "status": "running",
     "step": "ci",
     "version": "26.2"
    },
@@ -8388,5 +8393,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:29:48Z"
+ "updated_at": "2026-12-16T22:33:29Z"
 }
