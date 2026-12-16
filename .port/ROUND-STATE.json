@@ -2529,18 +2529,20 @@
       ".port/1.21.10/shared-renames.tsv"
      ]
     },
+    "finished": "2026-12-16T18:29:46Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@1.21.10:sync",
     "kind": "tool",
     "lock": false,
+    "note": "sync-shared committed b0497dc128c8 on neoforge-1.21.10",
     "phase": "upstream",
-    "pid": 27618,
-    "pstart": "737550",
-    "result": {},
+    "result": {
+     "commit": "b0497dc128c8fdba418eff56e8d85cf462d4fe1e",
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.10_sync.log"
+    },
     "started": "2026-12-16T18:29:06Z",
-    "status": "running",
+    "status": "ok",
     "step": "sync",
     "version": "1.21.10"
    },
@@ -4476,15 +4478,19 @@
     "dirs": [
      "jivinstev/TheLastSword#1.21.4"
     ],
+    "dispatched": "2026-12-16T18:29:32Z",
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.4:review",
     "kind": "agent",
     "lock": false,
     "phase": "review",
+    "pstart": "737550",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T18:29:32Z",
+    "status": "running",
     "step": "review",
     "version": "1.21.4"
    },
@@ -7091,5 +7097,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T18:29:32Z"
+ "updated_at": "2026-12-16T18:29:46Z"
 }
