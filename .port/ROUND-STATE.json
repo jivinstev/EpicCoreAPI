@@ -2815,11 +2815,14 @@
     "finished": "2026-12-16T18:59:45Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.10:gates",
     "kind": "tool",
     "lock": true,
     "note": "runs again: code committed after the gated commit 0e5506e38828 (.port/1.21.10/INVENTORY-CHECK.json, .port/1.21.8/INVENTORY-CHECK.json): the gates run again before the push",
     "phase": "overhead",
+    "pid": 27618,
+    "pstart": "737550",
     "result": {
      "ci_record": true,
      "gated_at": 1797447198.4463944,
@@ -2829,8 +2832,8 @@
      "regated_for": "636104dedf53d60008b1c2f18b5dd8531b3d7cf3",
      "regated_from": "0e5506e38828ce54ad35202c3426d8abc943bc62"
     },
-    "started": "2026-12-16T18:53:18Z",
-    "status": "pending",
+    "started": "2026-12-16T20:05:17Z",
+    "status": "running",
     "step": "gates",
     "version": "1.21.10"
    },
@@ -5502,14 +5505,19 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:05:17Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:reviewref",
     "kind": "tool",
     "lock": false,
+    "note": "the version has its own work this round: a fresh review",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.8_reviewref.log"
+    },
+    "started": "2026-12-16T20:05:17Z",
+    "status": "ok",
     "step": "reviewref",
     "version": "1.21.8"
    },
@@ -7520,5 +7528,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:05:14Z"
+ "updated_at": "2026-12-16T20:05:17Z"
 }
