@@ -4069,12 +4069,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.2:resync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "pre_merge": "5df977eb35a710bedd1093fbd6d32e84fcf351a1"
+    },
+    "started": "2026-12-16T21:45:27Z",
+    "status": "running",
     "step": "resync",
     "version": "26.2"
    },
@@ -6830,14 +6836,19 @@
       "jivinstev/EpicCoreAPI"
      ]
     },
+    "finished": "2026-12-16T21:45:28Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.11:freeze",
     "kind": "tool",
     "lock": false,
+    "note": "freeze moved (unchanged); 6 reviewed change(s) recorded",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.11_freeze.log"
+    },
+    "started": "2026-12-16T21:45:27Z",
+    "status": "ok",
     "step": "freeze",
     "version": "1.21.11"
    },
@@ -8095,5 +8106,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:45:25Z"
+ "updated_at": "2026-12-16T21:45:28Z"
 }
