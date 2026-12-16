@@ -575,7 +575,7 @@
      "recorded": {}
     },
     "name": "TheLastSword",
-    "pins_installed": "37700395adce89f7bdc32858aa2a4f5f3170eb2ee1377042bae2e375d2c28306",
+    "pins_installed": "97bb1597474f53b78e4795974d89dc2686cffc9165631a0da82ef007535e870a",
     "shared": {
      "1.21.10": {
       "adopt": [
@@ -1140,12 +1140,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@1.21.3:mergeup",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 2316,
+    "pstart": "32810",
+    "result": {
+     "pre_merge": "b430d19e501e8859c4f024ec5af573355b17135d"
+    },
+    "started": "2026-12-16T17:09:11Z",
+    "status": "running",
     "step": "mergeup",
     "version": "1.21.3"
    },
@@ -3855,19 +3861,30 @@
     "dirs": [
      "jivinstev/TheLastSword"
     ],
+    "dispatched": "2026-12-16T17:09:12Z",
     "extra": {
      "libraries": [
       "jivinstev/EpicCoreAPI"
      ]
     },
+    "finished": "2026-12-16T17:09:52Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.1:repin-head",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "blocking": [],
+     "commits": [
+      "d96416c2"
+     ],
+     "fixed": [],
+     "summary": "$ROUND_DIR/round/summaries/TheLastSword@1.21.1_repin-head.md"
+    },
+    "started": "2026-12-16T17:09:12Z",
+    "status": "ok",
     "step": "repin-head",
     "version": "1.21.1"
    },
@@ -6747,5 +6764,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:09:08Z"
+ "updated_at": "2026-12-16T17:09:52Z"
 }
