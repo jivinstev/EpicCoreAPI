@@ -7366,20 +7366,21 @@
     "extra": {
      "from": "neoforge-1.21.11"
     },
+    "finished": "2026-12-16T22:15:15Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.1.2:resync",
     "kind": "tool",
     "lock": false,
+    "note": "neoforge-1.21.11 brought up again: nothing shipped changed",
     "phase": "upstream",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
-     "pre_merge": "6b0c3960b515debb0221036339c1334cd425c389"
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.1.2_resync.log",
+     "moved": [],
+     "pre_merge": null
     },
     "started": "2026-12-16T22:09:41Z",
-    "status": "running",
+    "status": "ok",
     "step": "resync",
     "version": "26.1.2"
    },
@@ -8269,5 +8270,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:14:50Z"
+ "updated_at": "2026-12-16T22:15:16Z"
 }
