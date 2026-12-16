@@ -943,7 +943,8 @@ public class EntityUtil {
                 return entity.hurtOrSimulate(damageSource, amount);
             }
             float before = getHealth(entity);
-            entity.invulnerableTime = 0;
+            // 26.3 (V123): 1.21's hurt cooldown is LivingEntity.damageCooldownTime; Entity.invulnerableTime is now temporary invulnerability, left alone as 1.21 had none
+            entity.damageCooldownTime = 0;
             entity.hurt(damageSource, amount);
             float expected = before - amount;
             float actual = getHealth(entity);
