@@ -4212,12 +4212,22 @@
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.2:release",
     "kind": "tool",
     "lock": false,
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "after_merge": [],
+     "dispatched_at": "2026-12-16T22:07:45Z",
+     "dispatching_at": "2026-12-16T22:07:45Z",
+     "from_run": 49913968087,
+     "released_sha": "a77190f966d181840133c1f416f263cddc7fa5c7"
+    },
+    "started": "2026-12-16T22:07:41Z",
+    "status": "running",
     "step": "release",
     "version": "26.2"
    },
@@ -4504,12 +4514,18 @@
     },
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
+    "host": "vm",
     "id": "EpicCoreAPI@26.3:resync",
     "kind": "tool",
     "lock": false,
     "phase": "upstream",
-    "result": {},
-    "status": "pending",
+    "pid": 28866,
+    "pstart": "1452465",
+    "result": {
+     "pre_merge": "f0dd81f0f37e68abf4ec08941091687c5d3a4aac"
+    },
+    "started": "2026-12-16T22:07:41Z",
+    "status": "running",
     "step": "resync",
     "version": "26.3"
    },
@@ -7831,23 +7847,20 @@
      "from": "26.2",
      "head_cascade": false
     },
-    "finished": "2026-12-16T21:33:01Z",
+    "finished": "2026-12-16T22:08:04Z",
     "fixes": 1,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.3:mergeup",
     "kind": "tool",
     "lock": false,
-    "note": "fixed by TheLastSword@26.3_mergeup+fix; runs again",
+    "note": "26.2 merged into neoforge-26.3, A/B green",
     "phase": "upstream",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
      "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_mergeup.log",
-     "pre_merge": "c3495783fde25067a8f46d79f7bac90a18602df8"
+     "pre_merge": null
     },
     "started": "2026-12-16T21:52:52Z",
-    "status": "running",
+    "status": "ok",
     "step": "mergeup",
     "version": "26.3"
    },
@@ -8224,5 +8237,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:07:38Z"
+ "updated_at": "2026-12-16T22:08:04Z"
 }
