@@ -7284,18 +7284,19 @@
       "jivinstev/EpicCoreAPI"
      ]
     },
+    "finished": "2026-12-16T22:03:22Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.1.2:freeze",
     "kind": "tool",
     "lock": false,
+    "note": "freeze moved (unchanged); 6 reviewed change(s) recorded",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
-    "result": {},
+    "result": {
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.1.2_freeze.log"
+    },
     "started": "2026-12-16T22:03:21Z",
-    "status": "running",
+    "status": "ok",
     "step": "freeze",
     "version": "26.1.2"
    },
@@ -8212,5 +8213,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:03:21Z"
+ "updated_at": "2026-12-16T22:03:22Z"
 }
