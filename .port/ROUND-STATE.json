@@ -5529,15 +5529,27 @@
     "dirs": [
      "jivinstev/TheLastSword#1.21.8"
     ],
+    "dispatched": "2026-12-16T20:05:19Z",
     "extra": {},
+    "finished": "2026-12-16T20:07:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:review",
     "kind": "agent",
     "lock": false,
+    "note": "ok",
     "phase": "review",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "blocking": [],
+     "commits": [
+      "46af4a23"
+     ],
+     "fixed": [],
+     "not_ok": 0,
+     "summary": "$ROUND_DIR/round/summaries/TheLastSword@1.21.8_review.md"
+    },
+    "started": "2026-12-16T20:05:19Z",
+    "status": "ok",
     "step": "review",
     "version": "1.21.8"
    },
@@ -5550,14 +5562,16 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:07:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:fix",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "fix",
     "version": "1.21.8"
    },
@@ -5570,14 +5584,16 @@
      "jivinstev/TheLastSword#1.21.8"
     ],
     "extra": {},
+    "finished": "2026-12-16T20:07:39Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.8:recheck",
     "kind": "agent",
     "lock": false,
+    "note": "the review left no not-ok row",
     "phase": "review",
     "result": {},
-    "status": "pending",
+    "status": "skipped",
     "step": "recheck",
     "version": "1.21.8"
    },
@@ -7528,5 +7544,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T20:05:17Z"
+ "updated_at": "2026-12-16T20:07:39Z"
 }
