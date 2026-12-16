@@ -821,18 +821,17 @@
     "extra": {},
     "finished": "2026-12-16T16:32:27Z",
     "fixes": 1,
-    "fixing": true,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.1:ci-check",
     "kind": "tool",
     "lock": false,
-    "note": "9 workflow warning(s): fork-branches: ci-check: WARNING neoforge-1.21.3: its workflow pins Port CI kit 66, older than kit 112",
+    "note": "fixed by EpicCoreAPI@1.21.1_ci-check+fix; runs again",
     "phase": "overhead",
     "result": {
      "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.1_ci-check.log"
     },
     "started": "2026-12-16T16:32:29Z",
-    "status": "running",
+    "status": "pending",
     "step": "ci-check",
     "version": "1.21.1"
    },
@@ -6671,5 +6670,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T16:34:25Z"
+ "updated_at": "2026-12-16T16:36:07Z"
 }
