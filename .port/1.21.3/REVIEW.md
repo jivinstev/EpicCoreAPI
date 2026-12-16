@@ -15,9 +15,11 @@ tools/fork-port.py adds a `?` row for every item it finds unreviewed; it never c
 
 Migrated from the layer's .multiversion/targets/1.21.3/REVIEW.md by tools/fork-branches.py: the commit is a layer commit, mapped in MIGRATED.json.
 
-- reviewer: fresh agent (reviewer subagent, 2026-10-30 weekly round step 4, job EpicCoreAPI@1.21.3_review, 1.21.3 only, re-review of ECA-038 d01f091 and the head cascades since ca7533f), not the fixer
-- date: 2026-10-30
-- commit: d01f091
+- reviewer: fresh agent (reviewer subagent, 2026-12-16 weekly round step 4, job EpicCoreAPI@1.21.3_review, 1.21.3 only, re-review of the head cascade 2c20bb2 since d01f091), not the fixer
+- date: 2026-12-16
+- commit: 2c20bb2
+
+Re-review 2026-12-16 (git diff d01f091 2c20bb2 outside .port/.github: build.gradle, EcaBossBarRenderer.java, README.md; no reviewed row's file, renames.tsv, shared-renames.tsv or accesstransformer.cfg changed, so every row below stands as found): build.gradle drops the unused Progwml6 and ModMaven repositories (cascade of 411330c, identical to the parent; no dependency resolves from them, and the 1.21.3 build at this head produced all four jars); EcaBossBarRenderer.drawRenderType adds setOverlay(NO_OVERLAY) per vertex (cascade of ECA-049 3b9633d) -- checked in neoforge-21.3.97 BufferBuilder: setOverlay writes UV1 only when beginElement(UV1) != -1, so it fills NEW_ENTITY-format types and is a no-op for formats without UV1; the built mr jar has the 4 calls. Both ok, 0 not-ok.
 
 | kind | file | verdict | note |
 |---|---|---|---|
