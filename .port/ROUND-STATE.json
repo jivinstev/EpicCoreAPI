@@ -1401,14 +1401,21 @@
      "jivinstev/EpicCoreAPI#1.21.3"
     ],
     "extra": {},
+    "finished": "2026-12-16T17:33:09Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
     "id": "EpicCoreAPI@1.21.3:merge",
     "kind": "tool",
     "lock": false,
+    "note": "#150 merged (81b1941dc69c)",
     "phase": "overhead",
-    "result": {},
-    "status": "pending",
+    "result": {
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@1.21.3_merge.log",
+     "merge_sha": "81b1941dc69c1fc5ba85433ebdb84f56bc994ee9",
+     "merged_at": "2026-12-16T17:33:09Z"
+    },
+    "started": "2026-12-16T17:33:04Z",
+    "status": "ok",
     "step": "merge",
     "version": "1.21.3"
    },
@@ -6868,5 +6875,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T17:33:01Z"
+ "updated_at": "2026-12-16T17:33:09Z"
 }
