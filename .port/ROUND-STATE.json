@@ -6689,15 +6689,19 @@
     "dirs": [
      "jivinstev/TheLastSword#1.21.11"
     ],
+    "dispatched": "2026-12-16T21:32:35Z",
     "extra": {},
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
+    "host": "vm",
     "id": "TheLastSword@1.21.11:review",
     "kind": "agent",
     "lock": false,
     "phase": "review",
+    "pstart": "1452465",
     "result": {},
-    "status": "pending",
+    "started": "2026-12-16T21:32:35Z",
+    "status": "running",
     "step": "review",
     "version": "1.21.11"
    },
@@ -7617,18 +7621,20 @@
       "src/main/java/net/the_last_sword/mv/LegacyGl.java"
      ]
     },
+    "finished": "2026-12-16T21:32:57Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@26.3:sync",
     "kind": "tool",
     "lock": false,
+    "note": "sync-shared committed c3495783fde2 on neoforge-26.3",
     "phase": "upstream",
-    "pid": 28866,
-    "pstart": "1452465",
-    "result": {},
+    "result": {
+     "commit": "c3495783fde25067a8f46d79f7bac90a18602df8",
+     "log": "$ROUND_DIR/round/logs/TheLastSword@26.3_sync.log"
+    },
     "started": "2026-12-16T21:32:32Z",
-    "status": "running",
+    "status": "ok",
     "step": "sync",
     "version": "26.3"
    },
@@ -8030,5 +8036,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:32:32Z"
+ "updated_at": "2026-12-16T21:32:57Z"
 }
