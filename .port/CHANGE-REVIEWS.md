@@ -122,3 +122,5 @@ commit_current). Written by the keep-current round driver; a union record.
 | `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | a6731b23bdaafb3e414997d967722ad477b6b1e4 | c0f285463ac0a2a3be0566fd77a89b9d5a2b81e9 | ok | jivinstev/EpicCoreAPI 1.21.10, round 2026-12-16 |
 | `.port/1.21.11/shared-renames.tsv` | 0deb27f0eacb31f5bca4dcd7cd580285238f7fb4 | 407062e82d9d247038f167ca8e9b09574fac8a39 | ok | jivinstev/EpicCoreAPI 1.21.11, round 2026-12-16 |
 | `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | 2888a96b6e72847b50b8f61766ce25672e3565cc | 6aa0dffcfcc004edc454a9fd03028de14d3ac3da | ok | jivinstev/EpicCoreAPI 1.21.11, round 2026-12-16 |
+| `.port/26.2/shared-renames.tsv` | b6c29e4b407f7ecc414de3e456c69a4d84c9d84c | 0ce9aec4b00e8ec28526a471b6de3268cfb97c98 | ok | jivinstev/EpicCoreAPI 26.2, round 2026-12-16 |
+| `src/main/java/net/eca/client/render/EcaBossBarRenderer.java` | b101c92ff8e4d3d7f5a4ba1c59adbc3782be0ee8 | 24b7e3fc12365feda7002c18dfcc147ed232f644 | ok | jivinstev/EpicCoreAPI 26.2, round 2026-12-16 |
