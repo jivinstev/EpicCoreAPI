@@ -8510,18 +8510,28 @@
     ],
     "extra": {},
     "final": true,
+    "finished": "2026-12-16T23:13:35Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
-    "host": "vm",
     "id": "TheLastSword@1.21.1:ledger",
     "kind": "tool",
     "lock": false,
+    "note": "1 status update(s), pushed; 1 fix(es) for the default branch (the close lists them)",
     "phase": "overhead",
-    "pid": 17728,
-    "pstart": "2123041",
-    "result": {},
+    "result": {
+     "added": [],
+     "ledger_commits": [
+      "4bfcda86bbc1f41ae0f6efb2a872961ed71939ee"
+     ],
+     "log": "$ROUND_DIR/round/logs/TheLastSword@1.21.1_ledger.log",
+     "refused": [],
+     "unmerged": [],
+     "upstream": [
+      "- 994f6511c6 26.3: NeoForge 26.3.0.117, and no Entity field wildcard (#148) (26.3): version-specific (a file it touches differs on forge-1.20.1), kept at its version"
+     ]
+    },
     "started": "2026-12-16T23:10:43Z",
-    "status": "running",
+    "status": "ok",
     "step": "ledger",
     "version": "1.21.1"
    },
@@ -8579,5 +8589,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T23:11:23Z"
+ "updated_at": "2026-12-16T23:13:35Z"
 }
