@@ -6930,13 +6930,13 @@
      "jivinstev/TheLastSword#1.21.11"
     ],
     "extra": {},
-    "finished": "2026-12-16T21:52:13Z",
+    "finished": "2026-12-16T22:03:26Z",
     "fixes": 0,
     "fork": "jivinstev/TheLastSword",
     "id": "TheLastSword@1.21.11:pr",
     "kind": "tool",
     "lock": false,
-    "note": "runs again: TheLastSword@1.21.11_ci+fix may have changed the code it gated",
+    "note": "#155 (keep-current/2026-12-16-1.21.11 -> neoforge-1.21.11)",
     "phase": "overhead",
     "resets": 1,
     "result": {
@@ -6945,8 +6945,8 @@
      "sha": "2d2900700c58afc5e7667b465e7d62c24210b905",
      "work": "keep-current/2026-12-16-1.21.11"
     },
-    "started": "2026-12-16T21:52:09Z",
-    "status": "pending",
+    "started": "2026-12-16T22:03:25Z",
+    "status": "ok",
     "step": "pr",
     "version": "1.21.11"
    },
@@ -8213,5 +8213,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T22:03:24Z"
+ "updated_at": "2026-12-16T22:03:26Z"
 }
