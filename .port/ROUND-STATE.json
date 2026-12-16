@@ -3812,24 +3812,25 @@
      "jivinstev/EpicCoreAPI#26.1.2"
     ],
     "extra": {},
+    "finished": "2026-12-16T21:43:04Z",
     "fixes": 0,
     "fork": "jivinstev/EpicCoreAPI",
-    "host": "vm",
     "id": "EpicCoreAPI@26.1.2:release",
     "kind": "tool",
     "lock": false,
+    "note": "pre-release eca-1.1.9-fix-fix-mc26.1.2-r3",
     "phase": "overhead",
-    "pid": 28866,
-    "pstart": "1452465",
     "result": {
      "after_merge": [],
      "dispatched_at": "2026-12-16T21:37:57Z",
      "dispatching_at": "2026-12-16T21:37:57Z",
      "from_run": 49908315107,
-     "released_sha": "8e3ac4df053b9af45519df6ec99f949039a97884"
+     "log": "$ROUND_DIR/round/logs/EpicCoreAPI@26.1.2_release.log",
+     "released_sha": "8e3ac4df053b9af45519df6ec99f949039a97884",
+     "tag": "eca-1.1.9-fix-fix-mc26.1.2-r3"
     },
     "started": "2026-12-16T21:37:55Z",
-    "status": "running",
+    "status": "ok",
     "step": "release",
     "version": "26.1.2"
    },
@@ -8089,5 +8090,5 @@
   "round_start": "2026-12-16T16:28:48Z",
   "schema": 1
  },
- "updated_at": "2026-12-16T21:40:35Z"
+ "updated_at": "2026-12-16T21:43:04Z"
 }
